@@ -1,5 +1,13 @@
 # Banking Portfolio Analytics
 
+
+[![Data quality tests](https://github.com/melidominguezz/bankingPortfolioAnalytics/actions/workflows/tests.yml/badge.svg)](https://github.com/melidominguezz/bankingPortfolioAnalytics/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
+![Data](https://img.shields.io/badge/Data-Synthetic-2E7D32)
+
+
 Proyecto de análisis de datos y Business Intelligence aplicado a una cartera bancaria ficticia. Integra una base de clientes, empresas, productos e historial mensual para detectar oportunidades comerciales y evaluar la calidad de los datos.
 
 **Datos de demostración:** 862 clientes, 96 empresas y 12 meses de historial simulado. No representa clientes, operaciones ni decisiones de una entidad real.
@@ -103,7 +111,7 @@ docs/              Resultados y metodología
 
 ## Validación y límites
 
-Las nueve pruebas de Python/SQLite pasaron localmente. Se incluyen pruebas de conteos, unicidad, integridad, reglas comerciales, historial y generación reproducible. El workflow de GitHub Actions se ejecutará al publicar el repositorio.
+Las nueve pruebas de Python/SQLite pasaron localmente. Se incluyen pruebas de conteos, unicidad, integridad, reglas comerciales, historial y generación reproducible. El workflow de GitHub Actions ejecuta automáticamente las pruebas de calidad de datos ante cambios en el repositorio. Las nueve pruebas automatizadas se ejecutaron satisfactoriamente.
 
 Las consultas M se ejecutaron en Power BI Desktop, se incorporaron las 16 medidas DAX mediante TMDL y se verificaron los cuatro indicadores principales contra SQL. La autora comprobó la interacción de los filtros. No se ha realizado una prueba exhaustiva de todas las medidas ni de todos los escenarios. El archivo Excel se conserva de la etapa anterior; no se garantiza la actualización automática de sus rangos al añadir filas. Ver [metodología](docs/metodologia.md) para conocer los supuestos y diferencias de implementación.
 
