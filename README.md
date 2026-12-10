@@ -1,7 +1,7 @@
 # Banking Portfolio Analytics
 
 
-[![Data quality tests](https://github.com/melidominguezz/bankingPortfolioAnalytics/actions/workflows/tests.yml/badge.svg)](https://github.com/melidominguezz/bankingPortfolioAnalytics/actions/workflows/tests.yml)
+[![Data quality tests](https://github.com/melidominguezz/banking-portfolio-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/melidominguezz/banking-portfolio-analytics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
