@@ -43,6 +43,12 @@ flowchart LR
 
 Las ramas SQL, Power Query y Excel utilizan la misma instantánea de datos incluida. Excel es una copia analítica independiente, no se sincroniza automáticamente con los CSV. El generador permite crear escenarios adicionales sin sustituir la instantánea publicada.
 
+## Documentación técnica
+
+- [Diccionario de datos](docs/diccionario-datos.md): columnas, tipos y campos derivados.
+- [Modelo de datos](docs/modelo-datos.md): diagramas entidad-relación, granularidad y decisiones de integración.
+- [Conclusiones comerciales](docs/conclusiones-comerciales.md): interpretación de resultados sintéticos y límites.
+
 ## Tecnologías
 
 | Tecnología | Uso |
