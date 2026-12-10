@@ -1,0 +1,506 @@
+﻿EMPRESA_ID,EMPRESA,CLIENTE_ID,CLIENTE,CLASIFICACION,ANTIGUEDAD_MESES,HABER_UMES,TIPO_PLAN,EJECUTIVO_ID,PERSONA_ID
+FIC-E003,Empresa ficticia 003,FIC-C0003,Cliente ficticio 0003,Seguimiento,175,1160000,Basico,FIC-X09,FIC-P0003
+FIC-E004,Empresa ficticia 004,FIC-C0004,Cliente ficticio 0004,Restriccion,90,1370000,Premium,FIC-X10,FIC-P0004
+FIC-E008,Empresa ficticia 008,FIC-C0008,Cliente ficticio 0008,Desarrollo,5,1400000,Basico,FIC-X02,FIC-P0008
+FIC-E009,Empresa ficticia 009,FIC-C0009,Cliente ficticio 0009,Restriccion,64,2200000,Basico,FIC-X07,FIC-P0009
+FIC-E010,Empresa ficticia 010,FIC-C0010,Cliente ficticio 0010,Seguimiento,61,800000,Premium,FIC-X10,FIC-P0010
+FIC-E011,Empresa ficticia 011,FIC-C0011,Cliente ficticio 0011,Expansion,27,1200000,Premium,FIC-X03,FIC-P0011
+FIC-E015,Empresa ficticia 015,FIC-C0015,Cliente ficticio 0015,Desarrollo,70,2010000,Plus,FIC-X11,FIC-P0015
+FIC-E018,Empresa ficticia 018,FIC-C0018,Cliente ficticio 0018,Expansion,99,1950000,Sin plan,FIC-X01,FIC-P0018
+FIC-E021,Empresa ficticia 021,FIC-C0021,Cliente ficticio 0021,Revision,49,530000,Plus,FIC-X04,FIC-P0021
+FIC-E022,Empresa ficticia 022,FIC-C0022,Cliente ficticio 0022,Desarrollo,18,450000,Basico,FIC-X05,FIC-P0022
+FIC-E024,Empresa ficticia 024,FIC-C0024,Cliente ficticio 0024,Revision,61,1840000,Basico,FIC-X09,FIC-P0024
+FIC-E025,Empresa ficticia 025,FIC-C0025,Cliente ficticio 0025,Estable,66,,Basico,FIC-X11,FIC-P0025
+FIC-E026,Empresa ficticia 026,FIC-C0026,Cliente ficticio 0026,Sin clasificar,79,970000,Premium,FIC-X04,FIC-P0026
+FIC-E027,Empresa ficticia 027,FIC-C0027,Cliente ficticio 0027,Sin clasificar,42,1850000,Basico,FIC-X06,FIC-P0027
+FIC-E028,Empresa ficticia 028,FIC-C0028,Cliente ficticio 0028,Seguimiento,25,1830000,Plus,FIC-X01,FIC-P0028
+FIC-E029,Empresa ficticia 029,FIC-C0029,Cliente ficticio 0029,Recuperacion,104,2520000,Basico,FIC-X03,FIC-P0029
+FIC-E030,Empresa ficticia 030,FIC-C0030,Cliente ficticio 0030,Estable,67,980000,Basico,FIC-X01,FIC-P0030
+FIC-E032,Empresa ficticia 032,FIC-C0032,Cliente ficticio 0032,Expansion,2,2590000,Premium,FIC-X10,FIC-P0032
+FIC-E035,Empresa ficticia 035,FIC-C0035,Cliente ficticio 0035,Revision,10,1270000,Plus,FIC-X11,FIC-P0035
+FIC-E036,Empresa ficticia 036,FIC-C0036,Cliente ficticio 0036,Desarrollo,91,1580000,Premium,FIC-X10,FIC-P0036
+FIC-E037,Empresa ficticia 037,FIC-C0037,Cliente ficticio 0037,Seguimiento,132,1280000,Sin plan,FIC-X05,FIC-P0037
+FIC-E041,Empresa ficticia 041,FIC-C0041,Cliente ficticio 0041,Seguimiento,12,1660000,Sin plan,FIC-X12,FIC-P0041
+FIC-E043,Empresa ficticia 043,FIC-C0043,Cliente ficticio 0043,Seguimiento,178,1400000,Basico,FIC-X02,FIC-P0043
+FIC-E044,Empresa ficticia 044,FIC-C0044,Cliente ficticio 0044,Sin clasificar,67,580000,Plus,FIC-X05,FIC-P0044
+FIC-E047,Empresa ficticia 047,FIC-C0047,Cliente ficticio 0047,Restriccion,103,1490000,Premium,FIC-X11,FIC-P0047
+FIC-E049,Empresa ficticia 049,FIC-C0049,Cliente ficticio 0049,Sin clasificar,55,2340000,Premium,FIC-X04,FIC-P0049
+FIC-E052,Empresa ficticia 052,FIC-C0052,Cliente ficticio 0052,Restriccion,72,450000,Premium,FIC-X04,FIC-P0052
+FIC-E056,Empresa ficticia 056,FIC-C0056,Cliente ficticio 0056,Expansion,30,630000,Sin plan,FIC-X04,FIC-P0056
+FIC-E058,Empresa ficticia 058,FIC-C0058,Cliente ficticio 0058,Expansion,127,1750000,Premium,FIC-X11,FIC-P0058
+FIC-E059,Empresa ficticia 059,FIC-C0059,Cliente ficticio 0059,Desarrollo,11,2380000,Sin plan,FIC-X09,FIC-P0059
+FIC-E060,Empresa ficticia 060,FIC-C0060,Cliente ficticio 0060,Expansion,84,650000,Basico,FIC-X06,FIC-P0060
+FIC-E061,Empresa ficticia 061,FIC-C0061,Cliente ficticio 0061,Revision,68,480000,Plus,FIC-X03,FIC-P0061
+FIC-E063,Empresa ficticia 063,FIC-C0063,Cliente ficticio 0063,Revision,38,2300000,Basico,FIC-X07,FIC-P0063
+FIC-E067,Empresa ficticia 067,FIC-C0067,Cliente ficticio 0067,Restriccion,76,2070000,Premium,FIC-X03,FIC-P0067
+FIC-E069,Empresa ficticia 069,FIC-C0069,Cliente ficticio 0069,Restriccion,8,610000,Plus,FIC-X12,FIC-P0069
+FIC-E071,Empresa ficticia 071,FIC-C0071,Cliente ficticio 0071,Desarrollo,8,2080000,Plus,FIC-X01,FIC-P0071
+FIC-E072,Empresa ficticia 072,FIC-C0072,Cliente ficticio 0072,Seguimiento,96,1580000,Sin plan,FIC-X03,FIC-P0072
+FIC-E074,Empresa ficticia 074,FIC-C0074,Cliente ficticio 0074,Desarrollo,172,740000,Basico,FIC-X03,FIC-P0074
+FIC-E076,Empresa ficticia 076,FIC-C0076,Cliente ficticio 0076,Estable,74,2130000,Plus,FIC-X07,FIC-P0076
+FIC-E077,Empresa ficticia 077,FIC-C0077,Cliente ficticio 0077,Restriccion,60,2200000,Sin plan,FIC-X09,FIC-P0077
+FIC-E080,Empresa ficticia 080,FIC-C0080,Cliente ficticio 0080,Desarrollo,74,1760000,Premium,FIC-X07,FIC-P0080
+FIC-E081,Empresa ficticia 081,FIC-C0081,Cliente ficticio 0081,Expansion,149,1970000,Sin plan,FIC-X05,FIC-P0081
+FIC-E082,Empresa ficticia 082,FIC-C0082,Cliente ficticio 0082,Expansion,91,540000,Sin plan,FIC-X05,FIC-P0082
+FIC-E086,Empresa ficticia 086,FIC-C0086,Cliente ficticio 0086,Seguimiento,90,1900000,Premium,FIC-X09,FIC-P0086
+FIC-E087,Empresa ficticia 087,FIC-C0087,Cliente ficticio 0087,Seguimiento,155,1280000,Sin plan,FIC-X02,FIC-P0087
+FIC-E088,Empresa ficticia 088,FIC-C0088,Cliente ficticio 0088,Restriccion,135,1180000,Plus,FIC-X01,FIC-P0088
+FIC-E089,Empresa ficticia 089,FIC-C0089,Cliente ficticio 0089,Desarrollo,20,1960000,Plus,FIC-X03,FIC-P0089
+FIC-E091,Empresa ficticia 091,FIC-C0091,Cliente ficticio 0091,Sin clasificar,134,920000,Premium,FIC-X07,FIC-P0091
+FIC-E092,Empresa ficticia 092,FIC-C0092,Cliente ficticio 0092,Desarrollo,111,1130000,Premium,FIC-X02,FIC-P0092
+FIC-E096,Empresa ficticia 096,FIC-C0096,Cliente ficticio 0096,Revision,179,1730000,Plus,FIC-X03,FIC-P0096
+FIC-E063,Empresa ficticia 063,FIC-C0097,Cliente ficticio 0097,Revision,104,2390000,Basico,FIC-X04,FIC-P0097
+FIC-E028,Empresa ficticia 028,FIC-C0099,Cliente ficticio 0099,Seguimiento,-2,1970000,Basico,FIC-X03,FIC-P0099
+FIC-E006,Empresa ficticia 006,FIC-C0100,Cliente ficticio 0100,Seguimiento,60,1420000,Plus,FIC-X02,FIC-P0100
+FIC-E025,Empresa ficticia 025,FIC-C0101,Cliente ficticio 0101,Estable,72,2600000,Sin plan,FIC-X11,FIC-P0101
+FIC-E050,Empresa ficticia 050,FIC-C0102,Cliente ficticio 0102,Revision,77,1790000,Plus,FIC-X02,FIC-P0102
+FIC-E004,Empresa ficticia 004,FIC-C0103,Cliente ficticio 0103,Restriccion,45,2180000,Sin plan,FIC-X09,FIC-P0103
+FIC-E087,Empresa ficticia 087,FIC-C0104,Cliente ficticio 0104,Seguimiento,160,1350000,Premium,FIC-X09,FIC-P0104
+FIC-E008,Empresa ficticia 008,FIC-C0105,Cliente ficticio 0105,Desarrollo,92,520000,Basico,FIC-X06,FIC-P0105
+FIC-E094,Empresa ficticia 094,FIC-C0106,Cliente ficticio 0106,Sin clasificar,121,620000,Basico,FIC-X01,FIC-P0106
+FIC-E078,Empresa ficticia 078,FIC-C0107,Cliente ficticio 0107,Recuperacion,120,630000,Premium,FIC-X03,FIC-P0107
+FIC-E056,Empresa ficticia 056,FIC-C0108,Cliente ficticio 0108,Expansion,45,1480000,Plus,FIC-X04,FIC-P0108
+FIC-E083,Empresa ficticia 083,FIC-C0110,Cliente ficticio 0110,Revision,163,2280000,Sin plan,FIC-X06,FIC-P0110
+FIC-E015,Empresa ficticia 015,FIC-C0112,Cliente ficticio 0112,Desarrollo,128,2320000,Sin plan,FIC-X03,FIC-P0112
+FIC-E083,Empresa ficticia 083,FIC-C0114,Cliente ficticio 0114,Revision,64,1330000,Plus,FIC-X02,FIC-P0114
+FIC-E069,Empresa ficticia 069,FIC-C0117,Cliente ficticio 0117,Restriccion,145,2080000,Sin plan,FIC-X06,FIC-P0117
+FIC-E014,Empresa ficticia 014,FIC-C0118,Cliente ficticio 0118,Seguimiento,122,1480000,Basico,FIC-X06,FIC-P0118
+FIC-E024,Empresa ficticia 024,FIC-C0120,Cliente ficticio 0120,Revision,162,630000,Plus,FIC-X03,FIC-P0120
+FIC-E054,Empresa ficticia 054,FIC-C0122,Cliente ficticio 0122,Desarrollo,62,1630000,Sin plan,FIC-X05,FIC-P0122
+FIC-E077,Empresa ficticia 077,FIC-C0123,Cliente ficticio 0123,Restriccion,128,1710000,Premium,FIC-X05,FIC-P0123
+FIC-E043,Empresa ficticia 043,FIC-C0124,Cliente ficticio 0124,Seguimiento,2,1970000,Basico,FIC-X11,FIC-P0124
+FIC-E090,Empresa ficticia 090,FIC-C0125,Cliente ficticio 0125,Desarrollo,159,2370000,Premium,FIC-X08,FIC-P0125
+FIC-E067,Empresa ficticia 067,FIC-C0126,Cliente ficticio 0126,Restriccion,161,800000,Basico,FIC-X01,FIC-P0126
+FIC-E020,Empresa ficticia 020,FIC-C0129,Cliente ficticio 0129,Recuperacion,77,760000,Basico,FIC-X03,FIC-P0129
+FIC-E050,Empresa ficticia 050,FIC-C0132,Cliente ficticio 0132,Revision,55,1340000,Sin plan,FIC-X10,FIC-P0132
+FIC-E021,Empresa ficticia 021,FIC-C0134,Cliente ficticio 0134,Revision,52,2010000,Basico,FIC-X04,FIC-P0134
+FIC-E006,Empresa ficticia 006,FIC-C0136,Cliente ficticio 0136,Seguimiento,162,780000,Sin plan,FIC-X03,FIC-P0136
+FIC-E088,Empresa ficticia 088,FIC-C0137,Cliente ficticio 0137,Restriccion,175,1540000,Plus,FIC-X11,FIC-P0137
+FIC-E011,Empresa ficticia 011,FIC-C0138,Cliente ficticio 0138,Expansion,38,890000,Sin plan,FIC-X03,FIC-P0138
+FIC-E069,Empresa ficticia 069,FIC-C0139,Cliente ficticio 0139,Restriccion,92,2120000,Premium,FIC-X10,FIC-P0139
+FIC-E093,Empresa ficticia 093,FIC-C0143,Cliente ficticio 0143,Revision,32,1380000,Basico,FIC-X08,FIC-P0143
+FIC-E084,Empresa ficticia 084,FIC-C0144,Cliente ficticio 0144,Revision,99,1480000,Plus,FIC-X01,FIC-P0144
+FIC-E006,Empresa ficticia 006,FIC-C0147,Cliente ficticio 0147,Seguimiento,62,1770000,Sin plan,FIC-X09,FIC-P0147
+FIC-E064,Empresa ficticia 064,FIC-C0148,Cliente ficticio 0148,Restriccion,125,,Sin plan,FIC-X07,FIC-P0148
+FIC-E008,Empresa ficticia 008,FIC-C0150,Cliente ficticio 0150,Desarrollo,18,1110000,Sin plan,FIC-X02,FIC-P0150
+FIC-E014,Empresa ficticia 014,FIC-C0151,Cliente ficticio 0151,Seguimiento,17,1540000,Plus,FIC-X02,FIC-P0151
+FIC-E075,Empresa ficticia 075,FIC-C0153,Cliente ficticio 0153,Revision,8,2150000,Basico,FIC-X05,FIC-P0153
+FIC-E027,Empresa ficticia 027,FIC-C0155,Cliente ficticio 0155,Sin clasificar,38,730000,Plus,FIC-X12,FIC-P0155
+FIC-E019,Empresa ficticia 019,FIC-C0157,Cliente ficticio 0157,Sin clasificar,77,2560000,Basico,FIC-X10,FIC-P0157
+FIC-E078,Empresa ficticia 078,FIC-C0160,Cliente ficticio 0160,Recuperacion,136,1790000,Premium,FIC-X06,FIC-P0160
+FIC-E085,Empresa ficticia 085,FIC-C0161,Cliente ficticio 0161,Expansion,53,2410000,Premium,FIC-X09,FIC-P0161
+FIC-E057,Empresa ficticia 057,FIC-C0162,Cliente ficticio 0162,Restriccion,36,2450000,Plus,FIC-X05,FIC-P0162
+FIC-E087,Empresa ficticia 087,FIC-C0163,Cliente ficticio 0163,Seguimiento,45,1270000,Sin plan,FIC-X04,FIC-P0163
+FIC-E002,Empresa ficticia 002,FIC-C0164,Cliente ficticio 0164,Restriccion,150,2500000,Sin plan,FIC-X10,FIC-P0164
+FIC-E044,Empresa ficticia 044,FIC-C0165,Cliente ficticio 0165,Sin clasificar,60,2010000,Sin plan,FIC-X10,FIC-P0165
+FIC-E048,Empresa ficticia 048,FIC-C0168,Cliente ficticio 0168,Seguimiento,151,1120000,Premium,FIC-X05,FIC-P0168
+FIC-E058,Empresa ficticia 058,FIC-C0173,Cliente ficticio 0173,Expansion,118,1550000,Sin plan,FIC-X09,FIC-P0173
+FIC-E077,Empresa ficticia 077,FIC-C0174,Cliente ficticio 0174,Restriccion,152,980000,Basico,FIC-X04,FIC-P0174
+FIC-E002,Empresa ficticia 002,FIC-C0175,Cliente ficticio 0175,Restriccion,168,1990000,Plus,FIC-X01,FIC-P0175
+FIC-E006,Empresa ficticia 006,FIC-C0176,Cliente ficticio 0176,Seguimiento,48,940000,Basico,FIC-X10,FIC-P0176
+FIC-E012,Empresa ficticia 012,FIC-C0177,Cliente ficticio 0177,Estable,43,2000000,Premium,FIC-X03,FIC-P0177
+FIC-E011,Empresa ficticia 011,FIC-C0178,Cliente ficticio 0178,Expansion,125,1110000,Basico,FIC-X12,FIC-P0178
+FIC-E076,Empresa ficticia 076,FIC-C0179,Cliente ficticio 0179,Estable,85,1200000,Basico,FIC-X11,FIC-P0179
+FIC-E042,Empresa ficticia 042,FIC-C0186,Cliente ficticio 0186,Restriccion,86,550000,Sin plan,FIC-X12,FIC-P0186
+FIC-E053,Empresa ficticia 053,FIC-C0189,Cliente ficticio 0189,Expansion,140,660000,Sin plan,FIC-X01,FIC-P0189
+FIC-E035,Empresa ficticia 035,FIC-C0190,Cliente ficticio 0190,Revision,139,1200000,Plus,FIC-X07,FIC-P0190
+FIC-E023,Empresa ficticia 023,FIC-C0191,Cliente ficticio 0191,Expansion,155,1640000,Plus,FIC-X04,FIC-P0191
+FIC-E046,Empresa ficticia 046,FIC-C0192,Cliente ficticio 0192,Recuperacion,46,1670000,Basico,FIC-X03,FIC-P0192
+FIC-E054,Empresa ficticia 054,FIC-C0193,Cliente ficticio 0193,Desarrollo,69,1250000,Plus,FIC-X08,FIC-P0193
+FIC-E010,Empresa ficticia 010,FIC-C0194,Cliente ficticio 0194,Seguimiento,140,940000,Basico,FIC-X05,FIC-P0194
+FIC-E091,Empresa ficticia 091,FIC-C0195,Cliente ficticio 0195,Sin clasificar,180,1240000,Sin plan,FIC-X02,FIC-P0195
+FIC-E088,Empresa ficticia 088,FIC-C0196,Cliente ficticio 0196,Restriccion,115,1160000,Basico,FIC-X11,FIC-P0196
+FIC-E063,Empresa ficticia 063,FIC-C0199,Cliente ficticio 0199,Revision,11,1930000,Premium,FIC-X09,FIC-P0199
+FIC-E067,Empresa ficticia 067,FIC-C0201,Cliente ficticio 0201,Restriccion,150,1980000,Basico,FIC-X06,FIC-P0201
+FIC-E072,Empresa ficticia 072,FIC-C0202,Cliente ficticio 0202,Seguimiento,110,790000,Sin plan,FIC-X01,FIC-P0202
+FIC-E045,Empresa ficticia 045,FIC-C0203,Cliente ficticio 0203,Recuperacion,19,1470000,Basico,FIC-X11,FIC-P0203
+FIC-E005,Empresa ficticia 005,FIC-C0204,Cliente ficticio 0204,Restriccion,61,640000,Premium,FIC-X06,FIC-P0204
+FIC-E017,Empresa ficticia 017,FIC-C0207,Cliente ficticio 0207,Seguimiento,179,1660000,Plus,FIC-X09,FIC-P0207
+FIC-E044,Empresa ficticia 044,FIC-C0213,Cliente ficticio 0213,Sin clasificar,131,1690000,Basico,FIC-X05,FIC-P0213
+FIC-E067,Empresa ficticia 067,FIC-C0216,Cliente ficticio 0216,Restriccion,15,1480000,Basico,FIC-X08,FIC-P0216
+FIC-E001,Empresa ficticia 001,FIC-C0217,Cliente ficticio 0217,Seguimiento,79,600000,Sin plan,FIC-X08,FIC-P0217
+FIC-E052,Empresa ficticia 052,FIC-C0221,Cliente ficticio 0221,Restriccion,22,660000,Plus,FIC-X08,FIC-P0221
+FIC-E031,Empresa ficticia 031,FIC-C0222,Cliente ficticio 0222,Recuperacion,87,540000,Plus,FIC-X09,FIC-P0222
+FIC-E051,Empresa ficticia 051,FIC-C0223,Cliente ficticio 0223,Estable,141,2270000,Basico,FIC-X01,FIC-P0223
+FIC-E032,Empresa ficticia 032,FIC-C0224,Cliente ficticio 0224,Expansion,152,950000,Sin plan,FIC-X10,FIC-P0224
+FIC-E086,Empresa ficticia 086,FIC-C0227,Cliente ficticio 0227,Seguimiento,166,1450000,Sin plan,FIC-X01,FIC-P0227
+FIC-E038,Empresa ficticia 038,FIC-C0230,Cliente ficticio 0230,Recuperacion,152,1930000,Premium,FIC-X07,FIC-P0230
+FIC-E087,Empresa ficticia 087,FIC-C0231,Cliente ficticio 0231,Seguimiento,141,1660000,Sin plan,FIC-X03,FIC-P0231
+FIC-E028,Empresa ficticia 028,FIC-C0232,Cliente ficticio 0232,Seguimiento,169,2030000,Premium,FIC-X07,FIC-P0232
+FIC-E042,Empresa ficticia 042,FIC-C0233,Cliente ficticio 0233,Restriccion,40,680000,Premium,FIC-X12,FIC-P0233
+FIC-E044,Empresa ficticia 044,FIC-C0235,Cliente ficticio 0235,Sin clasificar,141,1470000,Plus,FIC-X04,FIC-P0235
+FIC-E071,Empresa ficticia 071,FIC-C0237,Cliente ficticio 0237,Desarrollo,69,2120000,Sin plan,FIC-X01,FIC-P0237
+FIC-E037,Empresa ficticia 037,FIC-C0240,Cliente ficticio 0240,Seguimiento,45,1160000,Sin plan,FIC-X07,FIC-P0240
+FIC-E039,Empresa ficticia 039,FIC-C0241,Cliente ficticio 0241,Expansion,55,820000,Basico,FIC-X07,FIC-P0241
+FIC-E067,Empresa ficticia 067,FIC-C0242,Cliente ficticio 0242,Restriccion,13,2110000,Sin plan,FIC-X02,FIC-P0242
+FIC-E054,Empresa ficticia 054,FIC-C0244,Cliente ficticio 0244,Desarrollo,156,500000,Basico,FIC-X07,FIC-P0244
+FIC-E005,Empresa ficticia 005,FIC-C0245,Cliente ficticio 0245,Restriccion,87,880000,Sin plan,FIC-X06,FIC-P0245
+FIC-E059,Empresa ficticia 059,FIC-C0249,Cliente ficticio 0249,Desarrollo,25,960000,Plus,FIC-X06,FIC-P0249
+FIC-E025,Empresa ficticia 025,FIC-C0253,Cliente ficticio 0253,Estable,130,2270000,Basico,FIC-X01,FIC-P0253
+FIC-E063,Empresa ficticia 063,FIC-C0258,Cliente ficticio 0258,Revision,37,650000,Premium,FIC-X07,FIC-P0258
+FIC-E050,Empresa ficticia 050,FIC-C0260,Cliente ficticio 0260,Revision,48,670000,Sin plan,FIC-X02,FIC-P0260
+FIC-E076,Empresa ficticia 076,FIC-C0262,Cliente ficticio 0262,Estable,44,1280000,Basico,FIC-X05,FIC-P0262
+FIC-E031,Empresa ficticia 031,FIC-C0263,Cliente ficticio 0263,Recuperacion,106,2600000,Sin plan,FIC-X09,FIC-P0263
+FIC-E022,Empresa ficticia 022,FIC-C0264,Cliente ficticio 0264,Desarrollo,34,1870000,Premium,FIC-X01,FIC-P0264
+FIC-E049,Empresa ficticia 049,FIC-C0265,Cliente ficticio 0265,Sin clasificar,2,1490000,Basico,FIC-X11,FIC-P0265
+FIC-E015,Empresa ficticia 015,FIC-C0266,Cliente ficticio 0266,Desarrollo,167,2330000,Plus,FIC-X07,FIC-P0266
+FIC-E003,Empresa ficticia 003,FIC-C0267,Cliente ficticio 0267,Seguimiento,91,1180000,Basico,FIC-X04,FIC-P0267
+FIC-E086,Empresa ficticia 086,FIC-C0268,Cliente ficticio 0268,Seguimiento,59,490000,Basico,FIC-X08,FIC-P0268
+FIC-E025,Empresa ficticia 025,FIC-C0270,Cliente ficticio 0270,Estable,158,2180000,Sin plan,FIC-X07,FIC-P0270
+FIC-E084,Empresa ficticia 084,FIC-C0271,Cliente ficticio 0271,Revision,26,2300000,Basico,FIC-X08,FIC-P0271
+FIC-E020,Empresa ficticia 020,FIC-C0272,Cliente ficticio 0272,Recuperacion,53,770000,Basico,FIC-X01,FIC-P0272
+FIC-E034,Empresa ficticia 034,FIC-C0273,Cliente ficticio 0273,Sin clasificar,84,1480000,Premium,FIC-X08,FIC-P0273
+FIC-E091,Empresa ficticia 091,FIC-C0274,Cliente ficticio 0274,Sin clasificar,24,1020000,Basico,FIC-X04,FIC-P0274
+FIC-E079,Empresa ficticia 079,FIC-C0277,Cliente ficticio 0277,Desarrollo,124,2120000,Premium,FIC-X12,FIC-P0277
+FIC-E084,Empresa ficticia 084,FIC-C0279,Cliente ficticio 0279,Revision,5,650000,Basico,FIC-X09,FIC-P0279
+FIC-E073,Empresa ficticia 073,FIC-C0281,Cliente ficticio 0281,Restriccion,162,2300000,Sin plan,FIC-X06,FIC-P0281
+FIC-E086,Empresa ficticia 086,FIC-C0283,Cliente ficticio 0283,Seguimiento,90,2470000,Plus,FIC-X06,FIC-P0283
+FIC-E054,Empresa ficticia 054,FIC-C0287,Cliente ficticio 0287,Desarrollo,98,2310000,Basico,FIC-X07,FIC-P0287
+FIC-E095,Empresa ficticia 095,FIC-C0292,Cliente ficticio 0292,Estable,8,860000,Sin plan,FIC-X05,FIC-P0292
+FIC-E006,Empresa ficticia 006,FIC-C0297,Cliente ficticio 0297,Seguimiento,64,2280000,Basico,FIC-X10,FIC-P0297
+FIC-E043,Empresa ficticia 043,FIC-C0300,Cliente ficticio 0300,Seguimiento,71,700000,Basico,FIC-X01,FIC-P0300
+FIC-E039,Empresa ficticia 039,FIC-C0304,Cliente ficticio 0304,Expansion,92,1580000,Sin plan,FIC-X10,FIC-P0304
+FIC-E087,Empresa ficticia 087,FIC-C0305,Cliente ficticio 0305,Seguimiento,139,1170000,Plus,FIC-X12,FIC-P0305
+FIC-E012,Empresa ficticia 012,FIC-C0306,Cliente ficticio 0306,Estable,104,2480000,Basico,FIC-X10,FIC-P0306
+FIC-E061,Empresa ficticia 061,FIC-C0307,Cliente ficticio 0307,Revision,8,1500000,Sin plan,FIC-X03,FIC-P0307
+FIC-E092,Empresa ficticia 092,FIC-C0310,Cliente ficticio 0310,Desarrollo,170,2080000,Basico,FIC-X09,FIC-P0310
+FIC-E062,Empresa ficticia 062,FIC-C0311,Cliente ficticio 0311,,67,2400000,Sin plan,FIC-X06,FIC-P0311
+FIC-E021,Empresa ficticia 021,FIC-C0312,Cliente ficticio 0312,Revision,85,530000,Basico,FIC-X05,FIC-P0312
+FIC-E011,Empresa ficticia 011,FIC-C0313,Cliente ficticio 0313,Expansion,144,1530000,Premium,FIC-X08,FIC-P0313
+FIC-E032,Empresa ficticia 032,FIC-C0315,Cliente ficticio 0315,Expansion,25,690000,Basico,FIC-X08,FIC-P0315
+FIC-E067,Empresa ficticia 067,FIC-C0316,Cliente ficticio 0316,Restriccion,127,1660000,Premium,FIC-X07,FIC-P0316
+FIC-E093,Empresa ficticia 093,FIC-C0317,Cliente ficticio 0317,Revision,117,2400000,Sin plan,FIC-X12,FIC-P0317
+FIC-E035,Empresa ficticia 035,FIC-C0319,Cliente ficticio 0319,Revision,47,2400000,Sin plan,FIC-X11,FIC-P0319
+FIC-E055,Empresa ficticia 055,FIC-C0321,Cliente ficticio 0321,Desarrollo,110,800000,Plus,FIC-X11,FIC-P0321
+FIC-E068,Empresa ficticia 068,FIC-C0322,Cliente ficticio 0322,Revision,70,1590000,Premium,FIC-X04,FIC-P0322
+FIC-E044,Empresa ficticia 044,FIC-C0323,Cliente ficticio 0323,Sin clasificar,78,2100000,Basico,FIC-X01,FIC-P0323
+FIC-E061,Empresa ficticia 061,FIC-C0324,Cliente ficticio 0324,Revision,142,1200000,Basico,FIC-X09,FIC-P0324
+FIC-E052,Empresa ficticia 052,FIC-C0325,Cliente ficticio 0325,Restriccion,87,1580000,Plus,FIC-X03,FIC-P0325
+FIC-E095,Empresa ficticia 095,FIC-C0327,Cliente ficticio 0327,Estable,46,2210000,Basico,FIC-X10,FIC-P0327
+FIC-E049,Empresa ficticia 049,FIC-C0330,Cliente ficticio 0330,Sin clasificar,4,1780000,Plus,FIC-X10,FIC-P0330
+FIC-E048,Empresa ficticia 048,FIC-C0332,Cliente ficticio 0332,Seguimiento,85,2040000,Premium,FIC-X05,FIC-P0332
+FIC-E039,Empresa ficticia 039,FIC-C0333,Cliente ficticio 0333,Expansion,22,650000,Premium,FIC-X03,FIC-P0333
+FIC-E047,Empresa ficticia 047,FIC-C0334,Cliente ficticio 0334,Restriccion,113,2390000,Sin plan,FIC-X02,FIC-P0334
+FIC-E080,Empresa ficticia 080,FIC-C0335,Cliente ficticio 0335,Desarrollo,88,2330000,Sin plan,FIC-X06,FIC-P0335
+FIC-E067,Empresa ficticia 067,FIC-C0336,Cliente ficticio 0336,Restriccion,121,720000,Sin plan,FIC-X01,FIC-P0336
+FIC-E093,Empresa ficticia 093,FIC-C0337,Cliente ficticio 0337,Revision,103,1010000,Plus,FIC-X08,FIC-P0337
+FIC-E096,Empresa ficticia 096,FIC-C0339,Cliente ficticio 0339,Revision,120,1600000,Basico,FIC-X07,FIC-P0339
+FIC-E034,Empresa ficticia 034,FIC-C0340,Cliente ficticio 0340,Sin clasificar,54,2570000,Basico,FIC-X03,FIC-P0340
+FIC-E068,Empresa ficticia 068,FIC-C0342,Cliente ficticio 0342,Revision,104,870000,Basico,FIC-X08,FIC-P0342
+FIC-E011,Empresa ficticia 011,FIC-C0343,Cliente ficticio 0343,Expansion,45,730000,Premium,FIC-X09,FIC-P0343
+FIC-E035,Empresa ficticia 035,FIC-C0344,Cliente ficticio 0344,Revision,38,530000,Basico,FIC-X10,FIC-P0344
+FIC-E033,Empresa ficticia 033,FIC-C0345,Cliente ficticio 0345,Seguimiento,155,1800000,Plus,FIC-X07,FIC-P0345
+FIC-E007,Empresa ficticia 007,FIC-C0346,Cliente ficticio 0346,Desarrollo,81,1100000,Basico,FIC-X12,FIC-P0346
+FIC-E027,Empresa ficticia 027,FIC-C0347,Cliente ficticio 0347,Sin clasificar,91,2190000,Basico,FIC-X02,FIC-P0347
+FIC-E095,Empresa ficticia 095,FIC-C0348,Cliente ficticio 0348,Estable,98,1620000,Sin plan,FIC-X07,FIC-P0348
+FIC-E009,Empresa ficticia 009,FIC-C0350,Cliente ficticio 0350,Restriccion,56,1850000,Basico,FIC-X11,FIC-P0350
+FIC-E041,Empresa ficticia 041,FIC-C0351,Cliente ficticio 0351,Seguimiento,97,2120000,Sin plan,FIC-X11,FIC-P0351
+FIC-E055,Empresa ficticia 055,FIC-C0353,Cliente ficticio 0353,Desarrollo,47,2100000,Basico,FIC-X03,FIC-P0353
+FIC-E075,Empresa ficticia 075,FIC-C0354,Cliente ficticio 0354,Revision,5,2230000,Basico,FIC-X01,FIC-P0354
+FIC-E012,Empresa ficticia 012,FIC-C0356,Cliente ficticio 0356,Estable,67,670000,Plus,FIC-X08,FIC-P0356
+FIC-E044,Empresa ficticia 044,FIC-C0357,Cliente ficticio 0357,Sin clasificar,109,2320000,Premium,FIC-X04,FIC-P0357
+FIC-E060,Empresa ficticia 060,FIC-C0360,Cliente ficticio 0360,Expansion,128,2100000,Premium,FIC-X01,FIC-P0360
+FIC-E090,Empresa ficticia 090,FIC-C0361,Cliente ficticio 0361,Desarrollo,9,2030000,Premium,FIC-X10,FIC-P0361
+FIC-E032,Empresa ficticia 032,FIC-C0362,Cliente ficticio 0362,Expansion,111,1510000,Plus,FIC-X04,FIC-P0362
+FIC-E094,Empresa ficticia 094,FIC-C0363,Cliente ficticio 0363,Sin clasificar,73,900000,Plus,FIC-X09,FIC-P0363
+FIC-E074,Empresa ficticia 074,FIC-C0364,Cliente ficticio 0364,Desarrollo,31,2360000,Premium,FIC-X07,FIC-P0364
+FIC-E092,Empresa ficticia 092,FIC-C0365,Cliente ficticio 0365,Desarrollo,86,1450000,Premium,FIC-X07,FIC-P0365
+FIC-E037,Empresa ficticia 037,FIC-C0366,Cliente ficticio 0366,Seguimiento,125,1050000,Sin plan,FIC-X07,FIC-P0366
+FIC-E020,Empresa ficticia 020,FIC-C0369,Cliente ficticio 0369,Recuperacion,159,2420000,Basico,FIC-X12,FIC-P0369
+FIC-E061,Empresa ficticia 061,FIC-C0370,Cliente ficticio 0370,Revision,31,1540000,Premium,FIC-X06,FIC-P0370
+FIC-E037,Empresa ficticia 037,FIC-C0371,Cliente ficticio 0371,Seguimiento,171,1530000,Basico,FIC-X01,FIC-P0371
+FIC-E009,Empresa ficticia 009,FIC-C0372,Cliente ficticio 0372,Restriccion,139,1040000,Premium,FIC-X04,FIC-P0372
+FIC-E030,Empresa ficticia 030,FIC-C0375,Cliente ficticio 0375,Estable,141,2450000,Plus,FIC-X02,FIC-P0375
+FIC-E067,Empresa ficticia 067,FIC-C0376,Cliente ficticio 0376,Restriccion,73,570000,Plus,FIC-X08,FIC-P0376
+FIC-E036,Empresa ficticia 036,FIC-C0377,Cliente ficticio 0377,Desarrollo,43,1380000,Basico,FIC-X07,FIC-P0377
+FIC-E060,Empresa ficticia 060,FIC-C0379,Cliente ficticio 0379,Expansion,-2,1900000,Basico,FIC-X07,FIC-P0379
+FIC-E007,Empresa ficticia 007,FIC-C0380,Cliente ficticio 0380,Desarrollo,106,1930000,Premium,FIC-X08,FIC-P0380
+FIC-E084,Empresa ficticia 084,FIC-C0381,Cliente ficticio 0381,Revision,72,1940000,Plus,FIC-X12,FIC-P0381
+FIC-E016,Empresa ficticia 016,FIC-C0382,Cliente ficticio 0382,Sin clasificar,111,1590000,Basico,FIC-X01,FIC-P0382
+FIC-E002,Empresa ficticia 002,FIC-C0385,Cliente ficticio 0385,Restriccion,25,1650000,Sin plan,FIC-X09,FIC-P0385
+FIC-E011,Empresa ficticia 011,FIC-C0386,Cliente ficticio 0386,Expansion,154,1780000,Plus,FIC-X03,FIC-P0386
+FIC-E075,Empresa ficticia 075,FIC-C0387,Cliente ficticio 0387,Revision,61,840000,Plus,FIC-X12,FIC-P0387
+FIC-E040,Empresa ficticia 040,FIC-C0388,Cliente ficticio 0388,Recuperacion,38,820000,Premium,FIC-X11,FIC-P0388
+FIC-E045,Empresa ficticia 045,FIC-C0389,Cliente ficticio 0389,Recuperacion,97,2590000,Sin plan,FIC-X03,FIC-P0389
+FIC-E004,Empresa ficticia 004,FIC-C0395,Cliente ficticio 0395,Restriccion,179,2580000,Premium,FIC-X06,FIC-P0395
+FIC-E081,Empresa ficticia 081,FIC-C0397,Cliente ficticio 0397,Expansion,105,1440000,Basico,FIC-X08,FIC-P0397
+FIC-E081,Empresa ficticia 081,FIC-C0398,Cliente ficticio 0398,Expansion,60,2440000,Basico,FIC-X03,FIC-P0398
+FIC-E076,Empresa ficticia 076,FIC-C0401,Cliente ficticio 0401,Estable,129,1010000,Basico,FIC-X11,FIC-P0401
+FIC-E010,Empresa ficticia 010,FIC-C0402,Cliente ficticio 0402,Seguimiento,52,2360000,Plus,FIC-X02,FIC-P0402
+FIC-E075,Empresa ficticia 075,FIC-C0407,Cliente ficticio 0407,Revision,106,1120000,Sin plan,FIC-X03,FIC-P0407
+FIC-E045,Empresa ficticia 045,FIC-C0408,Cliente ficticio 0408,Recuperacion,109,1250000,Basico,FIC-X02,FIC-P0408
+FIC-E027,Empresa ficticia 027,FIC-C0409,Cliente ficticio 0409,Sin clasificar,78,580000,Premium,FIC-X03,FIC-P0409
+FIC-E084,Empresa ficticia 084,FIC-C0410,Cliente ficticio 0410,Revision,71,680000,Premium,FIC-X12,FIC-P0410
+FIC-E008,Empresa ficticia 008,FIC-C0411,Cliente ficticio 0411,Desarrollo,171,2490000,Basico,FIC-X05,FIC-P0411
+FIC-E020,Empresa ficticia 020,FIC-C0412,Cliente ficticio 0412,Recuperacion,178,870000,Premium,FIC-X04,FIC-P0412
+FIC-E096,Empresa ficticia 096,FIC-C0416,Cliente ficticio 0416,Revision,9,2340000,Sin plan,FIC-X02,FIC-P0416
+FIC-E096,Empresa ficticia 096,FIC-C0418,Cliente ficticio 0418,Revision,67,740000,Premium,FIC-X05,FIC-P0418
+FIC-E091,Empresa ficticia 091,FIC-C0419,Cliente ficticio 0419,Sin clasificar,125,790000,Basico,FIC-X11,FIC-P0419
+FIC-E090,Empresa ficticia 090,FIC-C0420,Cliente ficticio 0420,Desarrollo,98,2370000,Sin plan,FIC-X06,FIC-P0420
+FIC-E045,Empresa ficticia 045,FIC-C0421,Cliente ficticio 0421,Recuperacion,36,1050000,Basico,FIC-X03,FIC-P0421
+FIC-E048,Empresa ficticia 048,FIC-C0422,Cliente ficticio 0422,Seguimiento,2,1320000,Sin plan,FIC-X09,FIC-P0422
+FIC-E073,Empresa ficticia 073,FIC-C0424,Cliente ficticio 0424,Restriccion,75,2420000,Premium,FIC-X10,FIC-P0424
+FIC-E030,Empresa ficticia 030,FIC-C0427,Cliente ficticio 0427,Estable,9,720000,Sin plan,FIC-X07,FIC-P0427
+FIC-E008,Empresa ficticia 008,FIC-C0428,Cliente ficticio 0428,Desarrollo,106,2390000,Basico,FIC-X07,FIC-P0428
+FIC-E041,Empresa ficticia 041,FIC-C0429,Cliente ficticio 0429,Seguimiento,67,670000,Basico,FIC-X04,FIC-P0429
+FIC-E072,Empresa ficticia 072,FIC-C0435,Cliente ficticio 0435,Seguimiento,178,1220000,Sin plan,FIC-X09,FIC-P0435
+FIC-E070,Empresa ficticia 070,FIC-C0436,Cliente ficticio 0436,Sin clasificar,78,910000,Sin plan,FIC-X08,FIC-P0436
+FIC-E062,Empresa ficticia 062,FIC-C0437,Cliente ficticio 0437,Desarrollo,179,1180000,Plus,FIC-X01,FIC-P0437
+FIC-E022,Empresa ficticia 022,FIC-C0439,Cliente ficticio 0439,Desarrollo,146,570000,Premium,FIC-X10,FIC-P0439
+FIC-E004,Empresa ficticia 004,FIC-C0441,Cliente ficticio 0441,Restriccion,45,1130000,Basico,FIC-X06,FIC-P0441
+FIC-E032,Empresa ficticia 032,FIC-C0442,Cliente ficticio 0442,Expansion,139,2170000,Basico,FIC-X11,FIC-P0442
+FIC-E002,Empresa ficticia 002,FIC-C0444,Cliente ficticio 0444,Restriccion,68,650000,Sin plan,FIC-X06,FIC-P0444
+FIC-E066,Empresa ficticia 066,FIC-C0445,Cliente ficticio 0445,Revision,37,750000,Basico,FIC-X03,FIC-P0445
+FIC-E050,Empresa ficticia 050,FIC-C0446,Cliente ficticio 0446,Revision,29,1630000,Sin plan,FIC-X09,FIC-P0446
+FIC-E063,Empresa ficticia 063,FIC-C0447,Cliente ficticio 0447,Revision,38,2390000,Premium,FIC-X11,FIC-P0447
+FIC-E029,Empresa ficticia 029,FIC-C0449,Cliente ficticio 0449,Recuperacion,21,1680000,Sin plan,FIC-X06,FIC-P0449
+FIC-E046,Empresa ficticia 046,FIC-C0453,Cliente ficticio 0453,Recuperacion,15,850000,Plus,FIC-X05,FIC-P0453
+FIC-E088,Empresa ficticia 088,FIC-C0454,Cliente ficticio 0454,Restriccion,178,1690000,Premium,FIC-X09,FIC-P0454
+FIC-E055,Empresa ficticia 055,FIC-C0459,Cliente ficticio 0459,Desarrollo,46,1770000,Basico,FIC-X10,FIC-P0459
+FIC-E073,Empresa ficticia 073,FIC-C0460,Cliente ficticio 0460,Restriccion,10,560000,Basico,FIC-X10,FIC-P0460
+FIC-E057,Empresa ficticia 057,FIC-C0463,Cliente ficticio 0463,Restriccion,81,830000,Plus,FIC-X04,FIC-P0463
+FIC-E067,Empresa ficticia 067,FIC-C0467,Cliente ficticio 0467,Restriccion,72,1080000,Plus,FIC-X06,FIC-P0467
+FIC-E047,Empresa ficticia 047,FIC-C0469,Cliente ficticio 0469,Restriccion,91,1620000,Premium,FIC-X04,FIC-P0469
+FIC-E082,Empresa ficticia 082,FIC-C0471,Cliente ficticio 0471,Expansion,53,1130000,Plus,FIC-X03,FIC-P0471
+FIC-E068,Empresa ficticia 068,FIC-C0475,Cliente ficticio 0475,Revision,36,760000,Plus,FIC-X02,FIC-P0475
+FIC-E013,Empresa ficticia 013,FIC-C0476,Cliente ficticio 0476,Revision,86,2210000,Sin plan,FIC-X01,FIC-P0476
+FIC-E095,Empresa ficticia 095,FIC-C0479,Cliente ficticio 0479,Estable,120,2140000,Premium,FIC-X05,FIC-P0479
+FIC-E032,Empresa ficticia 032,FIC-C0480,Cliente ficticio 0480,Expansion,81,1340000,Basico,FIC-X07,FIC-P0480
+FIC-E034,Empresa ficticia 034,FIC-C0481,Cliente ficticio 0481,Sin clasificar,151,2460000,Sin plan,FIC-X09,FIC-P0481
+FIC-E009,Empresa ficticia 009,FIC-C0483,Cliente ficticio 0483,Restriccion,35,1350000,Sin plan,FIC-X05,FIC-P0483
+FIC-E036,Empresa ficticia 036,FIC-C0484,Cliente ficticio 0484,Desarrollo,93,1590000,Plus,FIC-X11,FIC-P0484
+FIC-E053,Empresa ficticia 053,FIC-C0486,Cliente ficticio 0486,Expansion,180,920000,Basico,FIC-X02,FIC-P0486
+FIC-E062,Empresa ficticia 062,FIC-C0487,Cliente ficticio 0487,Desarrollo,70,1710000,Sin plan,FIC-X08,FIC-P0487
+FIC-E056,Empresa ficticia 056,FIC-C0488,Cliente ficticio 0488,Expansion,146,580000,Sin plan,FIC-X11,FIC-P0488
+FIC-E031,Empresa ficticia 031,FIC-C0489,Cliente ficticio 0489,Recuperacion,68,960000,Sin plan,FIC-X04,FIC-P0489
+FIC-E018,Empresa ficticia 018,FIC-C0492,Cliente ficticio 0492,Expansion,18,2540000,Basico,FIC-X05,FIC-P0492
+FIC-E048,Empresa ficticia 048,FIC-C0493,Cliente ficticio 0493,Seguimiento,150,980000,Sin plan,FIC-X10,FIC-P0493
+FIC-E037,Empresa ficticia 037,FIC-C0494,Cliente ficticio 0494,Seguimiento,98,2080000,Sin plan,FIC-X03,FIC-P0494
+FIC-E070,Empresa ficticia 070,FIC-C0495,Cliente ficticio 0495,Sin clasificar,34,900000,Sin plan,FIC-X04,FIC-P0495
+FIC-E063,Empresa ficticia 063,FIC-C0496,Cliente ficticio 0496,Revision,161,1280000,Premium,FIC-X06,FIC-P0496
+FIC-E032,Empresa ficticia 032,FIC-C0497,Cliente ficticio 0497,Expansion,8,2590000,Premium,FIC-X09,FIC-P0497
+FIC-E054,Empresa ficticia 054,FIC-C0498,Cliente ficticio 0498,Desarrollo,27,1250000,Sin plan,FIC-X08,FIC-P0498
+FIC-E038,Empresa ficticia 038,FIC-C0499,Cliente ficticio 0499,Recuperacion,94,1970000,Plus,FIC-X09,FIC-P0499
+FIC-E069,Empresa ficticia 069,FIC-C0501,Cliente ficticio 0501,Restriccion,76,2280000,Sin plan,FIC-X06,FIC-P0501
+FIC-E059,Empresa ficticia 059,FIC-C0502,Cliente ficticio 0502,Desarrollo,166,1490000,Sin plan,FIC-X01,FIC-P0502
+FIC-E036,Empresa ficticia 036,FIC-C0503,Cliente ficticio 0503,Desarrollo,57,760000,Basico,FIC-X01,FIC-P0503
+FIC-E088,Empresa ficticia 088,FIC-C0504,Cliente ficticio 0504,Restriccion,176,1720000,Plus,FIC-X01,FIC-P0504
+FIC-E063,Empresa ficticia 063,FIC-C0506,Cliente ficticio 0506,Revision,58,1180000,Plus,FIC-X04,FIC-P0506
+FIC-E095,Empresa ficticia 095,FIC-C0507,Cliente ficticio 0507,Estable,129,1960000,Premium,FIC-X03,FIC-P0507
+FIC-E043,Empresa ficticia 043,FIC-C0510,Cliente ficticio 0510,Seguimiento,14,1360000,Basico,FIC-X07,FIC-P0510
+FIC-E004,Empresa ficticia 004,FIC-C0511,Cliente ficticio 0511,Restriccion,63,2320000,Sin plan,FIC-X05,FIC-P0511
+FIC-E038,Empresa ficticia 038,FIC-C0512,Cliente ficticio 0512,Recuperacion,116,2070000,Basico,FIC-X09,FIC-P0512
+FIC-E005,Empresa ficticia 005,FIC-C0515,Cliente ficticio 0515,Restriccion,86,2100000,Basico,FIC-X02,FIC-P0515
+FIC-E036,Empresa ficticia 036,FIC-C0517,Cliente ficticio 0517,Desarrollo,124,940000,Sin plan,FIC-X04,FIC-P0517
+FIC-E019,Empresa ficticia 019,FIC-C0518,Cliente ficticio 0518,Sin clasificar,66,1460000,Sin plan,FIC-X01,FIC-P0518
+FIC-E081,Empresa ficticia 081,FIC-C0520,Cliente ficticio 0520,Expansion,20,1600000,Basico,FIC-X09,FIC-P0520
+FIC-E058,Empresa ficticia 058,FIC-C0522,Cliente ficticio 0522,Expansion,97,600000,Sin plan,FIC-X10,FIC-P0522
+FIC-E040,Empresa ficticia 040,FIC-C0523,Cliente ficticio 0523,Recuperacion,125,2410000,Premium,FIC-X02,FIC-P0523
+FIC-E013,Empresa ficticia 013,FIC-C0526,Cliente ficticio 0526,Revision,112,580000,Plus,FIC-X01,FIC-P0526
+FIC-E072,Empresa ficticia 072,FIC-C0527,Cliente ficticio 0527,Seguimiento,158,740000,Basico,FIC-X10,FIC-P0527
+FIC-E029,Empresa ficticia 029,FIC-C0531,Cliente ficticio 0531,Recuperacion,19,900000,Premium,FIC-X01,FIC-P0531
+FIC-E093,Empresa ficticia 093,FIC-C0532,Cliente ficticio 0532,Revision,70,2120000,Plus,FIC-X07,FIC-P0532
+FIC-E083,Empresa ficticia 083,FIC-C0533,Cliente ficticio 0533,Revision,144,660000,Plus,FIC-X11,FIC-P0533
+FIC-E028,Empresa ficticia 028,FIC-C0534,Cliente ficticio 0534,Seguimiento,163,520000,Premium,FIC-X06,FIC-P0534
+FIC-E074,Empresa ficticia 074,FIC-C0537,Cliente ficticio 0537,Desarrollo,148,2560000,Plus,FIC-X07,FIC-P0537
+FIC-E067,Empresa ficticia 067,FIC-C0538,Cliente ficticio 0538,Restriccion,180,990000,Premium,FIC-X01,FIC-P0538
+FIC-E013,Empresa ficticia 013,FIC-C0540,Cliente ficticio 0540,Revision,56,1350000,Premium,FIC-X07,FIC-P0540
+FIC-E049,Empresa ficticia 049,FIC-C0541,Cliente ficticio 0541,Sin clasificar,36,1610000,Basico,FIC-X04,FIC-P0541
+FIC-E090,Empresa ficticia 090,FIC-C0542,Cliente ficticio 0542,Desarrollo,14,540000,Basico,FIC-X01,FIC-P0542
+FIC-E083,Empresa ficticia 083,FIC-C0545,Cliente ficticio 0545,Revision,12,1250000,Premium,FIC-X08,FIC-P0545
+FIC-E046,Empresa ficticia 046,FIC-C0546,Cliente ficticio 0546,Recuperacion,11,1460000,Plus,FIC-X11,FIC-P0546
+FIC-E048,Empresa ficticia 048,FIC-C0547,Cliente ficticio 0547,Seguimiento,113,2150000,Sin plan,FIC-X04,FIC-P0547
+FIC-E032,Empresa ficticia 032,FIC-C0549,Cliente ficticio 0549,Expansion,120,1000000,Sin plan,FIC-X10,FIC-P0549
+FIC-E085,Empresa ficticia 085,FIC-C0552,Cliente ficticio 0552,Expansion,118,2230000,Premium,FIC-X10,FIC-P0552
+FIC-E001,Empresa ficticia 001,FIC-C0555,Cliente ficticio 0555,Seguimiento,23,1140000,Premium,FIC-X05,FIC-P0555
+FIC-E034,Empresa ficticia 034,FIC-C0557,Cliente ficticio 0557,Sin clasificar,48,1850000,Sin plan,FIC-X08,FIC-P0557
+FIC-E075,Empresa ficticia 075,FIC-C0558,Cliente ficticio 0558,Revision,167,2410000,Plus,FIC-X02,FIC-P0558
+FIC-E055,Empresa ficticia 055,FIC-C0560,Cliente ficticio 0560,Desarrollo,18,890000,Plus,FIC-X02,FIC-P0560
+FIC-E035,Empresa ficticia 035,FIC-C0561,Cliente ficticio 0561,Revision,153,2430000,Basico,FIC-X04,FIC-P0561
+FIC-E095,Empresa ficticia 095,FIC-C0562,Cliente ficticio 0562,Estable,108,2140000,Sin plan,FIC-X12,FIC-P0562
+FIC-E086,Empresa ficticia 086,FIC-C0563,Cliente ficticio 0563,Seguimiento,72,1650000,Premium,FIC-X01,FIC-P0563
+FIC-E038,Empresa ficticia 038,FIC-C0567,Cliente ficticio 0567,Recuperacion,1,830000,Basico,FIC-X04,FIC-P0567
+FIC-E002,Empresa ficticia 002,FIC-C0568,Cliente ficticio 0568,Restriccion,100,1820000,Sin plan,FIC-X12,FIC-P0568
+FIC-E081,Empresa ficticia 081,FIC-C0570,Cliente ficticio 0570,Expansion,64,2070000,Sin plan,FIC-X12,FIC-P0570
+FIC-E079,Empresa ficticia 079,FIC-C0572,Cliente ficticio 0572,Desarrollo,54,1280000,Plus,FIC-X10,FIC-P0572
+FIC-E037,Empresa ficticia 037,FIC-C0575,Cliente ficticio 0575,Seguimiento,81,2490000,Premium,FIC-X08,FIC-P0575
+FIC-E024,Empresa ficticia 024,FIC-C0577,Cliente ficticio 0577,Revision,59,450000,Premium,FIC-X11,FIC-P0577
+FIC-E048,Empresa ficticia 048,FIC-C0578,Cliente ficticio 0578,Seguimiento,148,1010000,Premium,FIC-X01,FIC-P0578
+FIC-E094,Empresa ficticia 094,FIC-C0579,Cliente ficticio 0579,Sin clasificar,62,1480000,Sin plan,FIC-X12,FIC-P0579
+FIC-E046,Empresa ficticia 046,FIC-C0581,Cliente ficticio 0581,Recuperacion,123,1500000,Basico,FIC-X12,FIC-P0581
+FIC-E078,Empresa ficticia 078,FIC-C0582,Cliente ficticio 0582,Recuperacion,2,2420000,Plus,FIC-X06,FIC-P0582
+FIC-E026,Empresa ficticia 026,FIC-C0584,Cliente ficticio 0584,Sin clasificar,166,1380000,Premium,FIC-X02,FIC-P0584
+FIC-E035,Empresa ficticia 035,FIC-C0586,Cliente ficticio 0586,Revision,127,2360000,Sin plan,FIC-X04,FIC-P0586
+FIC-E057,Empresa ficticia 057,FIC-C0587,Cliente ficticio 0587,Restriccion,133,720000,Plus,FIC-X03,FIC-P0587
+FIC-E031,Empresa ficticia 031,FIC-C0588,Cliente ficticio 0588,Recuperacion,18,570000,Basico,FIC-X08,FIC-P0588
+FIC-E027,Empresa ficticia 027,FIC-C0589,Cliente ficticio 0589,Sin clasificar,149,2090000,Premium,FIC-X06,FIC-P0589
+FIC-E023,Empresa ficticia 023,FIC-C0590,Cliente ficticio 0590,Expansion,177,1690000,Plus,FIC-X07,FIC-P0590
+FIC-E082,Empresa ficticia 082,FIC-C0593,Cliente ficticio 0593,Expansion,17,2290000,Premium,FIC-X08,FIC-P0593
+FIC-E080,Empresa ficticia 080,FIC-C0596,Cliente ficticio 0596,Desarrollo,175,2050000,Premium,FIC-X02,FIC-P0596
+FIC-E026,Empresa ficticia 026,FIC-C0597,Cliente ficticio 0597,Sin clasificar,3,1080000,Sin plan,FIC-X08,FIC-P0597
+FIC-E018,Empresa ficticia 018,FIC-C0598,Cliente ficticio 0598,Expansion,170,2110000,Basico,FIC-X03,FIC-P0598
+FIC-E066,Empresa ficticia 066,FIC-C0600,Cliente ficticio 0600,Revision,12,2490000,Basico,FIC-X10,FIC-P0600
+FIC-E010,Empresa ficticia 010,FIC-C0601,Cliente ficticio 0601,Seguimiento,180,570000,Basico,FIC-X04,FIC-P0601
+FIC-E005,Empresa ficticia 005,FIC-C0603,Cliente ficticio 0603,Restriccion,137,1170000,Premium,FIC-X01,FIC-P0603
+FIC-E075,Empresa ficticia 075,FIC-C0604,Cliente ficticio 0604,Revision,117,940000,Premium,FIC-X03,FIC-P0604
+FIC-E042,Empresa ficticia 042,FIC-C0605,Cliente ficticio 0605,Restriccion,156,1210000,Basico,FIC-X11,FIC-P0605
+FIC-E002,Empresa ficticia 002,FIC-C0606,Cliente ficticio 0606,Restriccion,16,1430000,Premium,FIC-X05,FIC-P0606
+FIC-E047,Empresa ficticia 047,FIC-C0607,Cliente ficticio 0607,Restriccion,169,1400000,Basico,FIC-X04,FIC-P0607
+FIC-E069,Empresa ficticia 069,FIC-C0609,Cliente ficticio 0609,Restriccion,145,810000,Basico,FIC-X10,FIC-P0609
+FIC-E023,Empresa ficticia 023,FIC-C0610,Cliente ficticio 0610,,143,1840000,Premium,FIC-X02,FIC-P0610
+FIC-E040,Empresa ficticia 040,FIC-C0611,Cliente ficticio 0611,Recuperacion,143,1500000,Basico,FIC-X06,FIC-P0611
+FIC-E033,Empresa ficticia 033,FIC-C0612,Cliente ficticio 0612,Seguimiento,180,1980000,Sin plan,FIC-X01,FIC-P0612
+FIC-E078,Empresa ficticia 078,FIC-C0614,Cliente ficticio 0614,Recuperacion,137,990000,Premium,FIC-X06,FIC-P0614
+FIC-E026,Empresa ficticia 026,FIC-C0615,Cliente ficticio 0615,Sin clasificar,142,2250000,Premium,FIC-X11,FIC-P0615
+FIC-E063,Empresa ficticia 063,FIC-C0616,Cliente ficticio 0616,Revision,156,1650000,Sin plan,FIC-X01,FIC-P0616
+FIC-E082,Empresa ficticia 082,FIC-C0619,Cliente ficticio 0619,Expansion,30,1530000,Premium,FIC-X11,FIC-P0619
+FIC-E027,Empresa ficticia 027,FIC-C0620,Cliente ficticio 0620,Sin clasificar,158,2320000,Premium,FIC-X10,FIC-P0620
+FIC-E057,Empresa ficticia 057,FIC-C0623,Cliente ficticio 0623,Restriccion,94,1320000,Sin plan,FIC-X05,FIC-P0623
+FIC-E073,Empresa ficticia 073,FIC-C0627,Cliente ficticio 0627,Restriccion,172,1190000,Sin plan,FIC-X01,FIC-P0627
+FIC-E087,Empresa ficticia 087,FIC-C0631,Cliente ficticio 0631,Seguimiento,140,500000,Basico,FIC-X04,FIC-P0631
+FIC-E016,Empresa ficticia 016,FIC-C0632,Cliente ficticio 0632,Sin clasificar,36,1510000,Premium,FIC-X10,FIC-P0632
+FIC-E040,Empresa ficticia 040,FIC-C0633,Cliente ficticio 0633,Recuperacion,128,2240000,Sin plan,FIC-X04,FIC-P0633
+FIC-E021,Empresa ficticia 021,FIC-C0635,Cliente ficticio 0635,Revision,148,2590000,Sin plan,FIC-X03,FIC-P0635
+FIC-E067,Empresa ficticia 067,FIC-C0636,Cliente ficticio 0636,Restriccion,130,2510000,Sin plan,FIC-X02,FIC-P0636
+FIC-E078,Empresa ficticia 078,FIC-C0639,Cliente ficticio 0639,Recuperacion,52,1330000,Basico,FIC-X04,FIC-P0639
+FIC-E093,Empresa ficticia 093,FIC-C0640,Cliente ficticio 0640,Revision,38,1700000,Sin plan,FIC-X05,FIC-P0640
+FIC-E078,Empresa ficticia 078,FIC-C0642,Cliente ficticio 0642,Recuperacion,160,920000,Basico,FIC-X08,FIC-P0642
+FIC-E015,Empresa ficticia 015,FIC-C0645,Cliente ficticio 0645,Desarrollo,137,2230000,Basico,FIC-X09,FIC-P0645
+FIC-E055,Empresa ficticia 055,FIC-C0647,Cliente ficticio 0647,Desarrollo,132,1780000,Sin plan,FIC-X12,FIC-P0647
+FIC-E077,Empresa ficticia 077,FIC-C0648,Cliente ficticio 0648,Restriccion,35,2220000,Plus,FIC-X12,FIC-P0648
+FIC-E025,Empresa ficticia 025,FIC-C0649,Cliente ficticio 0649,Estable,80,2520000,Plus,FIC-X11,FIC-P0649
+FIC-E095,Empresa ficticia 095,FIC-C0650,Cliente ficticio 0650,Estable,1,1000000,Basico,FIC-X02,FIC-P0650
+FIC-E023,Empresa ficticia 023,FIC-C0651,Cliente ficticio 0651,Expansion,47,1220000,Sin plan,FIC-X06,FIC-P0651
+FIC-E058,Empresa ficticia 058,FIC-C0654,Cliente ficticio 0654,Expansion,178,1770000,Basico,FIC-X05,FIC-P0654
+FIC-E047,Empresa ficticia 047,FIC-C0656,Cliente ficticio 0656,Restriccion,25,760000,Sin plan,FIC-X07,FIC-P0656
+FIC-E046,Empresa ficticia 046,FIC-C0659,Cliente ficticio 0659,Recuperacion,1,1630000,Premium,FIC-X01,FIC-P0659
+FIC-E081,Empresa ficticia 081,FIC-C0660,Cliente ficticio 0660,Expansion,88,1310000,Premium,FIC-X05,FIC-P0660
+FIC-E072,Empresa ficticia 072,FIC-C0661,Cliente ficticio 0661,Seguimiento,139,1020000,Sin plan,FIC-X11,FIC-P0661
+FIC-E029,Empresa ficticia 029,FIC-C0662,Cliente ficticio 0662,Recuperacion,47,2030000,Sin plan,FIC-X10,FIC-P0662
+FIC-E024,Empresa ficticia 024,FIC-C0663,Cliente ficticio 0663,Revision,148,1090000,Sin plan,FIC-X12,FIC-P0663
+FIC-E052,Empresa ficticia 052,FIC-C0664,Cliente ficticio 0664,Restriccion,3,2130000,Premium,FIC-X05,FIC-P0664
+FIC-E087,Empresa ficticia 087,FIC-C0665,Cliente ficticio 0665,Seguimiento,93,1700000,Sin plan,FIC-X02,FIC-P0665
+FIC-E004,Empresa ficticia 004,FIC-C0666,Cliente ficticio 0666,Restriccion,155,1100000,Sin plan,FIC-X09,FIC-P0666
+FIC-E059,Empresa ficticia 059,FIC-C0670,Cliente ficticio 0670,Desarrollo,72,860000,Basico,FIC-X12,FIC-P0670
+FIC-E016,Empresa ficticia 016,FIC-C0671,Cliente ficticio 0671,Sin clasificar,88,1010000,Premium,FIC-X11,FIC-P0671
+FIC-E025,Empresa ficticia 025,FIC-C0673,Cliente ficticio 0673,Estable,151,1600000,Basico,FIC-X09,FIC-P0673
+FIC-E010,Empresa ficticia 010,FIC-C0675,Cliente ficticio 0675,Seguimiento,133,2110000,Premium,FIC-X01,FIC-P0675
+FIC-E013,Empresa ficticia 013,FIC-C0677,Cliente ficticio 0677,Revision,104,2310000,Basico,FIC-X10,FIC-P0677
+FIC-E092,Empresa ficticia 092,FIC-C0678,Cliente ficticio 0678,Desarrollo,137,2040000,Plus,FIC-X10,FIC-P0678
+FIC-E041,Empresa ficticia 041,FIC-C0679,Cliente ficticio 0679,Seguimiento,67,1570000,Sin plan,FIC-X05,FIC-P0679
+FIC-E009,Empresa ficticia 009,FIC-C0680,Cliente ficticio 0680,Restriccion,8,800000,Plus,FIC-X07,FIC-P0680
+FIC-E080,Empresa ficticia 080,FIC-C0681,Cliente ficticio 0681,Desarrollo,133,1240000,Sin plan,FIC-X07,FIC-P0681
+FIC-E059,Empresa ficticia 059,FIC-C0682,Cliente ficticio 0682,Desarrollo,95,2180000,Plus,FIC-X10,FIC-P0682
+FIC-E004,Empresa ficticia 004,FIC-C0684,Cliente ficticio 0684,Restriccion,72,1220000,Basico,FIC-X09,FIC-P0684
+FIC-E054,Empresa ficticia 054,FIC-C0685,Cliente ficticio 0685,Desarrollo,26,2300000,Basico,FIC-X04,FIC-P0685
+FIC-E011,Empresa ficticia 011,FIC-C0687,Cliente ficticio 0687,Expansion,15,1050000,Premium,FIC-X11,FIC-P0687
+FIC-E077,Empresa ficticia 077,FIC-C0688,Cliente ficticio 0688,Restriccion,154,2360000,Basico,FIC-X02,FIC-P0688
+FIC-E089,Empresa ficticia 089,FIC-C0689,Cliente ficticio 0689,Desarrollo,124,620000,Plus,FIC-X03,FIC-P0689
+FIC-E069,Empresa ficticia 069,FIC-C0690,Cliente ficticio 0690,Restriccion,58,1460000,Plus,FIC-X03,FIC-P0690
+FIC-E023,Empresa ficticia 023,FIC-C0693,Cliente ficticio 0693,Expansion,81,2460000,Plus,FIC-X03,FIC-P0693
+FIC-E083,Empresa ficticia 083,FIC-C0694,Cliente ficticio 0694,Revision,24,2450000,Premium,FIC-X07,FIC-P0694
+FIC-E096,Empresa ficticia 096,FIC-C0696,Cliente ficticio 0696,Revision,31,1810000,Premium,FIC-X09,FIC-P0696
+FIC-E034,Empresa ficticia 034,FIC-C0697,Cliente ficticio 0697,Sin clasificar,178,1810000,Sin plan,FIC-X09,FIC-P0697
+FIC-E004,Empresa ficticia 004,FIC-C0698,Cliente ficticio 0698,Restriccion,125,1160000,Sin plan,FIC-X09,FIC-P0698
+FIC-E091,Empresa ficticia 091,FIC-C0699,Cliente ficticio 0699,Sin clasificar,168,930000,Plus,FIC-X01,FIC-P0699
+FIC-E001,Empresa ficticia 001,FIC-C0701,Cliente ficticio 0701,Seguimiento,132,,Plus,FIC-X10,FIC-P0701
+FIC-E033,Empresa ficticia 033,FIC-C0702,Cliente ficticio 0702,Seguimiento,159,1420000,Sin plan,FIC-X07,FIC-P0702
+FIC-E012,Empresa ficticia 012,FIC-C0703,Cliente ficticio 0703,Estable,122,2420000,Basico,FIC-X02,FIC-P0703
+FIC-E066,Empresa ficticia 066,FIC-C0704,Cliente ficticio 0704,Revision,5,570000,Plus,FIC-X09,FIC-P0704
+FIC-E021,Empresa ficticia 021,FIC-C0705,Cliente ficticio 0705,Revision,90,2530000,Premium,FIC-X04,FIC-P0705
+FIC-E086,Empresa ficticia 086,FIC-C0706,Cliente ficticio 0706,Seguimiento,108,450000,Plus,FIC-X10,FIC-P0706
+FIC-E079,Empresa ficticia 079,FIC-C0707,Cliente ficticio 0707,Desarrollo,115,2280000,Premium,FIC-X09,FIC-P0707
+FIC-E037,Empresa ficticia 037,FIC-C0708,Cliente ficticio 0708,Seguimiento,83,480000,Basico,FIC-X04,FIC-P0708
+FIC-E036,Empresa ficticia 036,FIC-C0709,Cliente ficticio 0709,Desarrollo,98,700000,Plus,FIC-X05,FIC-P0709
+FIC-E060,Empresa ficticia 060,FIC-C0710,Cliente ficticio 0710,Expansion,94,880000,Plus,FIC-X03,FIC-P0710
+FIC-E050,Empresa ficticia 050,FIC-C0712,Cliente ficticio 0712,Revision,131,1330000,Basico,FIC-X03,FIC-P0712
+FIC-E030,Empresa ficticia 030,FIC-C0714,Cliente ficticio 0714,Estable,105,1230000,Plus,FIC-X01,FIC-P0714
+FIC-E009,Empresa ficticia 009,FIC-C0715,Cliente ficticio 0715,Restriccion,127,1190000,Basico,FIC-X09,FIC-P0715
+FIC-E041,Empresa ficticia 041,FIC-C0716,Cliente ficticio 0716,Seguimiento,98,1150000,Sin plan,FIC-X12,FIC-P0716
+FIC-E077,Empresa ficticia 077,FIC-C0717,Cliente ficticio 0717,Restriccion,160,840000,Basico,FIC-X08,FIC-P0717
+FIC-E001,Empresa ficticia 001,FIC-C0719,Cliente ficticio 0719,Seguimiento,164,970000,Premium,FIC-X03,FIC-P0719
+FIC-E017,Empresa ficticia 017,FIC-C0721,Cliente ficticio 0721,Seguimiento,158,830000,Sin plan,FIC-X11,FIC-P0721
+FIC-E020,Empresa ficticia 020,FIC-C0724,Cliente ficticio 0724,Recuperacion,101,1920000,Sin plan,FIC-X09,FIC-P0724
+FIC-E096,Empresa ficticia 096,FIC-C0726,Cliente ficticio 0726,Revision,43,2600000,Basico,FIC-X01,FIC-P0726
+FIC-E018,Empresa ficticia 018,FIC-C0728,Cliente ficticio 0728,Expansion,88,970000,Basico,FIC-X07,FIC-P0728
+FIC-E062,Empresa ficticia 062,FIC-C0729,Cliente ficticio 0729,Desarrollo,47,1320000,Premium,FIC-X06,FIC-P0729
+FIC-E051,Empresa ficticia 051,FIC-C0732,Cliente ficticio 0732,Estable,180,2000000,Plus,FIC-X02,FIC-P0732
+FIC-E051,Empresa ficticia 051,FIC-C0734,Cliente ficticio 0734,Estable,42,2180000,Plus,FIC-X01,FIC-P0734
+FIC-E045,Empresa ficticia 045,FIC-C0736,Cliente ficticio 0736,Recuperacion,71,1330000,Sin plan,FIC-X05,FIC-P0736
+FIC-E057,Empresa ficticia 057,FIC-C0737,Cliente ficticio 0737,Restriccion,107,690000,Basico,FIC-X12,FIC-P0737
+FIC-E019,Empresa ficticia 019,FIC-C0739,Cliente ficticio 0739,Sin clasificar,11,1780000,Sin plan,FIC-X03,FIC-P0739
+FIC-E095,Empresa ficticia 095,FIC-C0741,Cliente ficticio 0741,Estable,172,560000,Plus,FIC-X10,FIC-P0741
+FIC-E063,Empresa ficticia 063,FIC-C0742,Cliente ficticio 0742,Revision,126,610000,Sin plan,FIC-X01,FIC-P0742
+FIC-E061,Empresa ficticia 061,FIC-C0743,Cliente ficticio 0743,Revision,44,2410000,Premium,FIC-X12,FIC-P0743
+FIC-E053,Empresa ficticia 053,FIC-C0744,Cliente ficticio 0744,Expansion,123,2270000,Premium,FIC-X04,FIC-P0744
+FIC-E078,Empresa ficticia 078,FIC-C0746,Cliente ficticio 0746,Recuperacion,91,1300000,Plus,FIC-X11,FIC-P0746
+FIC-E033,Empresa ficticia 033,FIC-C0749,Cliente ficticio 0749,Seguimiento,93,1030000,Plus,FIC-X10,FIC-P0749
+FIC-E091,Empresa ficticia 091,FIC-C0750,Cliente ficticio 0750,Sin clasificar,75,820000,Sin plan,FIC-X05,FIC-P0750
+FIC-E055,Empresa ficticia 055,FIC-C0751,Cliente ficticio 0751,Desarrollo,4,940000,Basico,FIC-X11,FIC-P0751
+FIC-E055,Empresa ficticia 055,FIC-C0755,Cliente ficticio 0755,Desarrollo,142,710000,Sin plan,FIC-X10,FIC-P0755
+FIC-E090,Empresa ficticia 090,FIC-C0757,Cliente ficticio 0757,Desarrollo,103,2460000,Plus,FIC-X11,FIC-P0757
+FIC-E008,Empresa ficticia 008,FIC-C0760,Cliente ficticio 0760,Desarrollo,65,1860000,Basico,FIC-X12,FIC-P0760
+FIC-E033,Empresa ficticia 033,FIC-C0764,Cliente ficticio 0764,Seguimiento,4,2460000,Sin plan,FIC-X02,FIC-P0764
+FIC-E056,Empresa ficticia 056,FIC-C0766,Cliente ficticio 0766,Expansion,23,1070000,Plus,FIC-X05,FIC-P0766
+FIC-E083,Empresa ficticia 083,FIC-C0768,Cliente ficticio 0768,Revision,118,1420000,Plus,FIC-X12,FIC-P0768
+FIC-E020,Empresa ficticia 020,FIC-C0771,Cliente ficticio 0771,Recuperacion,146,720000,Sin plan,FIC-X05,FIC-P0771
+FIC-E041,Empresa ficticia 041,FIC-C0772,Cliente ficticio 0772,Seguimiento,180,480000,Plus,FIC-X05,FIC-P0772
+FIC-E034,Empresa ficticia 034,FIC-C0775,Cliente ficticio 0775,Sin clasificar,72,1760000,Sin plan,FIC-X09,FIC-P0775
+FIC-E073,Empresa ficticia 073,FIC-C0776,Cliente ficticio 0776,Restriccion,55,1700000,Basico,FIC-X06,FIC-P0776
+FIC-E020,Empresa ficticia 020,FIC-C0777,Cliente ficticio 0777,Recuperacion,32,2550000,Plus,FIC-X08,FIC-P0777
+FIC-E059,Empresa ficticia 059,FIC-C0778,Cliente ficticio 0778,Desarrollo,38,2460000,Sin plan,FIC-X01,FIC-P0778
+FIC-E058,Empresa ficticia 058,FIC-C0780,Cliente ficticio 0780,Expansion,71,980000,Premium,FIC-X10,FIC-P0780
+FIC-E043,Empresa ficticia 043,FIC-C0783,Cliente ficticio 0783,Seguimiento,27,1640000,Plus,FIC-X03,FIC-P0783
+FIC-E051,Empresa ficticia 051,FIC-C0785,Cliente ficticio 0785,Estable,121,1510000,Premium,FIC-X05,FIC-P0785
+FIC-E035,Empresa ficticia 035,FIC-C0786,Cliente ficticio 0786,Revision,37,740000,Sin plan,FIC-X12,FIC-P0786
+FIC-E088,Empresa ficticia 088,FIC-C0787,Cliente ficticio 0787,Restriccion,35,1330000,Basico,FIC-X09,FIC-P0787
+FIC-E071,Empresa ficticia 071,FIC-C0788,Cliente ficticio 0788,Desarrollo,133,2110000,Sin plan,FIC-X10,FIC-P0788
+FIC-E063,Empresa ficticia 063,FIC-C0789,Cliente ficticio 0789,Revision,140,2380000,Premium,FIC-X02,FIC-P0789
+FIC-E007,Empresa ficticia 007,FIC-C0791,Cliente ficticio 0791,Desarrollo,82,1130000,Sin plan,FIC-X01,FIC-P0791
+FIC-E001,Empresa ficticia 001,FIC-C0792,Cliente ficticio 0792,Seguimiento,84,1600000,Basico,FIC-X04,FIC-P0792
+FIC-E067,Empresa ficticia 067,FIC-C0793,Cliente ficticio 0793,Restriccion,28,2000000,Premium,FIC-X08,FIC-P0793
+FIC-E084,Empresa ficticia 084,FIC-C0794,Cliente ficticio 0794,Revision,169,2410000,Basico,FIC-X12,FIC-P0794
+FIC-E033,Empresa ficticia 033,FIC-C0798,Cliente ficticio 0798,Seguimiento,131,1010000,Sin plan,FIC-X10,FIC-P0798
+FIC-E046,Empresa ficticia 046,FIC-C0799,Cliente ficticio 0799,Recuperacion,101,540000,Plus,FIC-X02,FIC-P0799
+FIC-E019,Empresa ficticia 019,FIC-C0802,Cliente ficticio 0802,Sin clasificar,161,2160000,Plus,FIC-X11,FIC-P0802
+FIC-E089,Empresa ficticia 089,FIC-C0803,Cliente ficticio 0803,Desarrollo,48,1140000,Sin plan,FIC-X07,FIC-P0803
+FIC-E057,Empresa ficticia 057,FIC-C0804,Cliente ficticio 0804,Restriccion,89,480000,Plus,FIC-X04,FIC-P0804
+FIC-E003,Empresa ficticia 003,FIC-C0805,Cliente ficticio 0805,Seguimiento,139,710000,Premium,FIC-X11,FIC-P0805
+FIC-E092,Empresa ficticia 092,FIC-C0806,Cliente ficticio 0806,Desarrollo,158,1400000,Plus,FIC-X07,FIC-P0806
+FIC-E079,Empresa ficticia 079,FIC-C0808,Cliente ficticio 0808,Desarrollo,44,2330000,Basico,FIC-X01,FIC-P0808
+FIC-E050,Empresa ficticia 050,FIC-C0810,Cliente ficticio 0810,Revision,116,2320000,Basico,FIC-X04,FIC-P0810
+FIC-E084,Empresa ficticia 084,FIC-C0811,Cliente ficticio 0811,Revision,82,1480000,Premium,FIC-X04,FIC-P0811
+FIC-E034,Empresa ficticia 034,FIC-C0813,Cliente ficticio 0813,Sin clasificar,155,1000000,Premium,FIC-X11,FIC-P0813
+FIC-E086,Empresa ficticia 086,FIC-C0814,Cliente ficticio 0814,Seguimiento,46,1280000,Sin plan,FIC-X08,FIC-P0814
+FIC-E070,Empresa ficticia 070,FIC-C0815,Cliente ficticio 0815,Sin clasificar,49,1490000,Basico,FIC-X11,FIC-P0815
+FIC-E070,Empresa ficticia 070,FIC-C0816,Cliente ficticio 0816,Sin clasificar,26,2300000,Premium,FIC-X05,FIC-P0816
+FIC-E043,Empresa ficticia 043,FIC-C0818,Cliente ficticio 0818,Seguimiento,160,1010000,Sin plan,FIC-X08,FIC-P0818
+FIC-E046,Empresa ficticia 046,FIC-C0819,Cliente ficticio 0819,Recuperacion,72,1260000,Premium,FIC-X03,FIC-P0819
+FIC-E058,Empresa ficticia 058,FIC-C0820,Cliente ficticio 0820,Expansion,145,1930000,Basico,FIC-X06,FIC-P0820
+FIC-E038,Empresa ficticia 038,FIC-C0821,Cliente ficticio 0821,Recuperacion,13,1620000,Basico,FIC-X08,FIC-P0821
+FIC-E034,Empresa ficticia 034,FIC-C0823,Cliente ficticio 0823,Sin clasificar,101,2270000,Basico,FIC-X05,FIC-P0823
+FIC-E089,Empresa ficticia 089,FIC-C0824,Cliente ficticio 0824,Desarrollo,76,2110000,Basico,FIC-X03,FIC-P0824
+FIC-E033,Empresa ficticia 033,FIC-C0825,Cliente ficticio 0825,Seguimiento,51,1700000,Premium,FIC-X09,FIC-P0825
+FIC-E004,Empresa ficticia 004,FIC-C0826,Cliente ficticio 0826,Restriccion,83,1390000,Sin plan,FIC-X08,FIC-P0826
+FIC-E035,Empresa ficticia 035,FIC-C0828,Cliente ficticio 0828,Revision,12,1120000,Sin plan,FIC-X04,FIC-P0828
+FIC-E089,Empresa ficticia 089,FIC-C0829,Cliente ficticio 0829,Desarrollo,108,1490000,Premium,FIC-X10,FIC-P0829
+FIC-E006,Empresa ficticia 006,FIC-C0831,Cliente ficticio 0831,Seguimiento,94,870000,Plus,FIC-X02,FIC-P0831
+FIC-E073,Empresa ficticia 073,FIC-C0832,Cliente ficticio 0832,Restriccion,76,2140000,Basico,FIC-X05,FIC-P0832
+FIC-E014,Empresa ficticia 014,FIC-C0833,Cliente ficticio 0833,Seguimiento,175,1500000,Sin plan,FIC-X04,FIC-P0833
+FIC-E062,Empresa ficticia 062,FIC-C0834,Cliente ficticio 0834,Desarrollo,124,1090000,Basico,FIC-X02,FIC-P0834
+FIC-E039,Empresa ficticia 039,FIC-C0835,Cliente ficticio 0835,Expansion,98,1340000,Premium,FIC-X08,FIC-P0835
+FIC-E041,Empresa ficticia 041,FIC-C0837,Cliente ficticio 0837,Seguimiento,160,900000,Basico,FIC-X11,FIC-P0837
+FIC-E005,Empresa ficticia 005,FIC-C0838,Cliente ficticio 0838,Restriccion,107,1440000,Sin plan,FIC-X06,FIC-P0838
+FIC-E072,Empresa ficticia 072,FIC-C0839,Cliente ficticio 0839,Seguimiento,42,1030000,Plus,FIC-X09,FIC-P0839
+FIC-E071,Empresa ficticia 071,FIC-C0840,Cliente ficticio 0840,Desarrollo,17,1260000,Plus,FIC-X10,FIC-P0840
+FIC-E004,Empresa ficticia 004,FIC-C0841,Cliente ficticio 0841,Restriccion,57,760000,Sin plan,FIC-X02,FIC-P0841
+FIC-E096,Empresa ficticia 096,FIC-C0844,Cliente ficticio 0844,Revision,52,1470000,Plus,FIC-X01,FIC-P0844
+FIC-E085,Empresa ficticia 085,FIC-C0845,Cliente ficticio 0845,Expansion,160,460000,Sin plan,FIC-X10,FIC-P0845
+FIC-E083,Empresa ficticia 083,FIC-C0846,Cliente ficticio 0846,Revision,5,1770000,Basico,FIC-X09,FIC-P0846
+FIC-E089,Empresa ficticia 089,FIC-C0848,Cliente ficticio 0848,Desarrollo,97,1680000,Basico,FIC-X05,FIC-P0848
+FIC-E031,Empresa ficticia 031,FIC-C0852,Cliente ficticio 0852,Recuperacion,157,560000,Premium,FIC-X08,FIC-P0852
+FIC-E035,Empresa ficticia 035,FIC-C0853,Cliente ficticio 0853,Revision,36,1600000,Basico,FIC-X12,FIC-P0853
+FIC-E038,Empresa ficticia 038,FIC-C0854,Cliente ficticio 0854,Recuperacion,28,850000,Basico,FIC-X06,FIC-P0854
+FIC-E032,Empresa ficticia 032,FIC-C0860,Cliente ficticio 0860,Expansion,154,1630000,Basico,FIC-X02,FIC-P0860
+FIC-E028,Empresa ficticia 028,FIC-C0861,Cliente ficticio 0861,Seguimiento,180,2370000,Premium,FIC-X10,FIC-P0861
+FIC-E050,Empresa ficticia 050,FIC-C0862,Cliente ficticio 0862,Revision,14,1690000,Premium,FIC-X06,FIC-P0862

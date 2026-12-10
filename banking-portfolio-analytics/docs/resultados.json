@@ -1,0 +1,12 @@
+{
+  "registros": 862,
+  "clientes": 862,
+  "empresas": 96,
+  "registros_validos": 853,
+  "calidad_pct": 98.96,
+  "op_tarjeta": 194,
+  "op_seguro": 200,
+  "op_ahorro": 211,
+  "clientes_con_oportunidad": 359,
+  "haber_promedio": 1506748.25
+}

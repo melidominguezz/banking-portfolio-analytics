@@ -1,0 +1,27 @@
+let
+    Base = PQ_Cartera,
+    Empresas = Table.SelectColumns(PQ_Empresas, {"EMPRESA_ID", "SECTOR"}),
+    Nuevos = List.Buffer(PQ_Nuevos[CLIENTE_ID]),
+    Remod = List.Buffer(PQ_Remod[CLIENTE_ID]),
+    Conteos = Table.Group(Base, {"CLIENTE_ID"}, {{"Coincidencias", each Table.RowCount(_), Int64.Type}}),
+    Cruce = Table.NestedJoin(Base, {"EMPRESA_ID"}, Empresas, {"EMPRESA_ID"}, "EmpresaRef", JoinKind.LeftOuter),
+    Integridad = Table.AddColumn(Cruce, "INTEGRIDAD_PQ", each Table.RowCount([EmpresaRef]) = 1, type logical),
+    Sector = Table.AddColumn(Integridad, "SECTOR_PQ", each if [INTEGRIDAD_PQ] then [EmpresaRef]{0}[SECTOR] else null, type nullable text),
+    CruceConteos = Table.NestedJoin(Sector, {"CLIENTE_ID"}, Conteos, {"CLIENTE_ID"}, "Conteos", JoinKind.LeftOuter),
+    Duplicados = Table.AddColumn(CruceConteos, "DUPLICADO_PQ", each [Conteos]{0}[Coincidencias] > 1, type logical),
+    Origen = Table.AddColumn(Duplicados, "ORIGEN_PQ", each if List.Contains(Nuevos,[CLIENTE_ID]) and List.Contains(Remod,[CLIENTE_ID]) then "NUEVO + REMODULACION" else if List.Contains(Nuevos,[CLIENTE_ID]) then "NUEVO" else if List.Contains(Remod,[CLIENTE_ID]) then "REMODULACION" else "CARTERA", type text),
+    Completitud = Table.AddColumn(Origen, "COMPLETITUD_PQ", each List.NonNullCount({[EMPRESA_ID],[CLIENTE_ID],[CLASIFICACION],[HABER_UMES]}) = 4, type logical),
+    Consistencia = Table.AddColumn(Completitud, "CONSISTENCIA_PQ", each List.NonNullCount({[ANTIGUEDAD_MESES],[HABER_UMES],[MONTO_ORIGINAL],[SALDO_ACTUAL]}) = 4 and [ANTIGUEDAD_MESES] >= 0 and [HABER_UMES] >= 0 and [MONTO_ORIGINAL] >= 0 and [SALDO_ACTUAL] >= 0 and [SALDO_ACTUAL] <= [MONTO_ORIGINAL], type logical),
+    Resultado = Table.RemoveColumns(Consistencia,{"EmpresaRef","Conteos"}),
+    Calidad = Table.AddColumn(Resultado, "CALIDAD_OK", each if [COMPLETITUD_PQ] and [CONSISTENCIA_PQ] and [INTEGRIDAD_PQ] and not [DUPLICADO_PQ] then 1 else 0, Int64.Type),
+    Productos = Table.AddColumn(Calidad, "CANT_PRODUCTOS", each List.Count(List.Select(Record.ToList(Record.SelectFields(_, {"CUENTA_USD", "TARJETA_A", "TARJETA_B", "SEG_HOGAR", "SEG_RC", "SEG_AUTO", "SEG_VIDA", "SEG_PROTECCION", "SEG_AHORRO", "SEG_ACCIDENTES", "CRED_PERSONALES", "PLAZO_FIJO_PESOS", "PLAZO_FIJO_USD"})), each _ <> null and _ > 0)), Int64.Type),
+    Seguros = Table.AddColumn(Productos, "TIENE_SEGUROS", each if List.Sum(List.RemoveNulls(Record.ToList(Record.SelectFields(_, {"SEG_HOGAR", "SEG_RC", "SEG_AUTO", "SEG_VIDA", "SEG_PROTECCION", "SEG_AHORRO", "SEG_ACCIDENTES"})))) > 0 then 1 else 0, Int64.Type),
+    Restriccion = Table.AddColumn(Seguros, "RESTRICTIVO", each if [NIVEL_RIESGO] = null or [SECTOR_RESTRINGIDO] = null or [NIVEL_RIESGO] >= 2 or [SECTOR_RESTRINGIDO] = 1 or ([CLASIFICACION] <> null and Text.Contains([CLASIFICACION], "Restric")) then 1 else 0, Int64.Type),
+    Score = Table.AddColumn(Restriccion, "SCORE_OPORTUNIDAD", each (if [HABER_UMES] <> null and [HABER_UMES] >= 1500000 then 25 else 0) + (if [ANTIGUEDAD_MESES] <> null and [ANTIGUEDAD_MESES] >= 12 then 10 else 0) + (if [TARJETA_A] = 0 then 15 else 0) + (if [TARJETA_B] = 0 then 5 else 0) + (if [TIENE_SEGUROS] = 0 then 10 else 0) + (if [PLAZO_FIJO_PESOS] = 0 and [PLAZO_FIJO_USD] = 0 then 15 else 0) + (if [CANT_PRODUCTOS] <= 1 then 20 else 0) - 50 * [RESTRICTIVO], Int64.Type),
+    Segmento = Table.AddColumn(Score, "SEGMENTO_SCORE", each if [SCORE_OPORTUNIDAD] >= 50 then "Alta" else if [SCORE_OPORTUNIDAD] >= 25 then "Media" else "Baja", type text),
+    Tarjeta = Table.AddColumn(Segmento, "OP_TARJETA", each if [CALIDAD_OK] = 1 and [RESTRICTIVO] = 0 and [HABER_UMES] >= 1500000 and ([TARJETA_A] = 0 or [TARJETA_B] = 0) then 1 else 0, Int64.Type),
+    Seguro = Table.AddColumn(Tarjeta, "OP_SEGURO", each if [CALIDAD_OK] = 1 and [RESTRICTIVO] = 0 and [TIENE_SEGUROS] = 0 and [ANTIGUEDAD_MESES] >= 12 then 1 else 0, Int64.Type),
+    Ahorro = Table.AddColumn(Seguro, "OP_AHORRO", each if [CALIDAD_OK] = 1 and [RESTRICTIVO] = 0 and [HABER_UMES] >= 1500000 and [PLAZO_FIJO_PESOS] = 0 and [PLAZO_FIJO_USD] = 0 then 1 else 0, Int64.Type),
+    Motivo = Table.AddColumn(Ahorro, "MOTIVO", each if [CALIDAD_OK] = 0 then "Revisar datos" else if [RESTRICTIVO] = 1 then "Excluido por restriccion" else if [OP_TARJETA]+[OP_SEGURO]+[OP_AHORRO]=0 then "Sin oportunidad" else Text.Combine(List.RemoveNulls({if [OP_TARJETA]=1 then "Tarjeta" else null, if [OP_SEGURO]=1 then "Seguro" else null, if [OP_AHORRO]=1 then "Ahorro" else null}), "; "), type text)
+in
+    Motivo

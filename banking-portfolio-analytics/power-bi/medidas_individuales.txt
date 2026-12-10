@@ -1,0 +1,31 @@
+Clientes = DISTINCTCOUNT(Cartera[CLIENTE_ID])
+
+Empresas = DISTINCTCOUNT(Cartera[EMPRESA_ID])
+
+Haber promedio = AVERAGE(Cartera[HABER_UMES])
+
+Saldo préstamos = SUM(Cartera[SALDO_ACTUAL])
+
+Calidad % = DIVIDE(SUM(Cartera[CALIDAD_OK]), COUNTROWS(Cartera))
+
+Clientes con oportunidad = CALCULATE(DISTINCTCOUNT(Cartera[CLIENTE_ID]), FILTER(Cartera, Cartera[OP_TARJETA]+Cartera[OP_SEGURO]+Cartera[OP_AHORRO]>0))
+
+Oportunidades tarjeta = SUM(Cartera[OP_TARJETA])
+
+Oportunidades seguro = SUM(Cartera[OP_SEGURO])
+
+Oportunidades ahorro = SUM(Cartera[OP_AHORRO])
+
+Penetración tarjeta A = AVERAGE(Cartera[TARJETA_A])
+
+Penetración tarjeta B = AVERAGE(Cartera[TARJETA_B])
+
+Penetración seguros = AVERAGE(Cartera[TIENE_SEGUROS])
+
+Registros con alertas = COUNTROWS(Cartera)-SUM(Cartera[CALIDAD_OK])
+
+Haber mensual = AVERAGE(Historial[HABER])
+
+Clientes con haber mensual = CALCULATE(DISTINCTCOUNT(Historial[CLIENTE_ID]), FILTER(Historial, NOT ISBLANK(Historial[HABER])))
+
+Productos promedio mensual = AVERAGE(Historial[PRODUCTOS])

@@ -1,0 +1,97 @@
+﻿ORG_ID,EMPRESA,EMPRESA_ID,NIVEL,CUENTAS_ACTIVAS,CUENTAS_INACTIVAS,CUENTAS_BLOQUEADAS,SECTOR,SECTOR_RESTRINGIDO,CODIGO,CLASIFICACION,INDICADOR_1,INDICADOR_2,DEUDA_ENTIDAD,DEUDA_SISTEMA,EMPLEADOS_MES,EMPLEADOS_PROM_3M,SUMA_HABERES,PROMEDIO_3M,ASALARIADOS,FUENTE,FECHA_INFO,EJECUTIVO_ID
+FIC-O001,Empresa ficticia 001,FIC-E001,1,3,0,0,Comercio,0,3,Seguimiento,0.05,0.12,5100000,21500000,10,10,12940000,1294000,44,Simulacion independiente,2026-01-01,FIC-X03
+FIC-O002,Empresa ficticia 002,FIC-E002,1,3,2,1,Industria,0,4,Restriccion,0.7,0.99,0,5900000,9,9,15020000,1668888.89,15,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O003,Empresa ficticia 003,FIC-E003,1,3,2,0,Tecnologia,0,3,Seguimiento,0.85,0.84,6200000,26100000,5,5,6160000,1232000,42,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O004,Empresa ficticia 004,FIC-E004,3,2,2,1,Comercio,0,4,Restriccion,0.76,0.24,4400000,11000000,12,12,19110000,1592500,49,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O005,Empresa ficticia 005,FIC-E005,2,3,2,0,Tecnologia,0,4,Restriccion,0.57,0.64,14600000,15600000,13,13,18120000,1393846.15,33,Simulacion independiente,2026-01-01,FIC-X07
+FIC-O006,Empresa ficticia 006,FIC-E006,2,1,1,1,Tecnologia,0,3,Seguimiento,0.31,0.29,2500000,12300000,10,10,12190000,1219000,42,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O007,Empresa ficticia 007,FIC-E007,1,3,1,1,Tecnologia,0,2,Desarrollo,0.55,0.34,7600000,7800000,6,6,10320000,1720000,19,Simulacion independiente,2026-01-01,FIC-X01
+FIC-O008,Empresa ficticia 008,FIC-E008,1,1,0,1,Industria,0,2,Desarrollo,0.47,0.52,7800000,8600000,14,14,23470000,1676428.57,14,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O009,Empresa ficticia 009,FIC-E009,3,3,1,1,Servicios,0,4,Restriccion,0.33,0.67,1000000,5200000,12,12,16970000,1414166.67,32,Simulacion independiente,2026-01-01,FIC-X07
+FIC-O010,Empresa ficticia 010,FIC-E010,4,3,2,0,Industria,0,3,Seguimiento,0.96,0.48,10800000,13000000,9,9,12930000,1436666.67,20,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O011,Empresa ficticia 011,FIC-E011,4,4,1,0,Industria,0,6,Expansion,0.32,0.9,12100000,24100000,10,10,11920000,1192000,43,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O012,Empresa ficticia 012,FIC-E012,3,1,0,0,Servicios,0,1,Estable,0.41,0.18,12100000,21400000,8,8,14120000,1765000,19,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O013,Empresa ficticia 013,FIC-E013,2,4,2,1,Industria,0,8,Revision,0.17,0.31,6800000,17000000,8,8,11630000,1453750,10,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O014,Empresa ficticia 014,FIC-E014,3,3,2,1,Industria,0,3,Seguimiento,0.52,0.92,14700000,30100000,6,6,7650000,1275000,34,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O015,Empresa ficticia 015,FIC-E015,4,2,0,1,Servicios,0,2,Desarrollo,0.41,0.01,1900000,13800000,10,10,17420000,1742000,29,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O016,Empresa ficticia 016,FIC-E016,2,2,1,0,Comercio,0,5,Sin clasificar,0.13,0.29,9900000,23500000,8,8,9710000,1213750,10,Simulacion independiente,2026-01-01,FIC-X01
+FIC-O017,Empresa ficticia 017,FIC-E017,3,2,0,0,Tecnologia,0,3,Seguimiento,0.33,0.77,5200000,7300000,4,4,5860000,1465000,21,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O018,Empresa ficticia 018,FIC-E018,4,4,1,1,Industria,0,6,Expansion,0.17,0.63,500000,19600000,7,7,13080000,1868571.43,39,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O019,Empresa ficticia 019,FIC-E019,4,4,2,0,Industria,0,5,Sin clasificar,0.81,0.58,14400000,29900000,5,5,10370000,2074000,13,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O020,Empresa ficticia 020,FIC-E020,3,4,0,0,Servicios,0,7,Recuperacion,0.37,0.23,7200000,19900000,13,13,22240000,1710769.23,34,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O021,Empresa ficticia 021,FIC-E021,2,3,0,1,Servicios,0,8,Revision,0.33,0.44,4900000,16900000,5,5,8190000,1638000,40,Simulacion independiente,2026-01-01,FIC-X09
+FIC-O022,Empresa ficticia 022,FIC-E022,1,1,1,0,Tecnologia,0,2,Desarrollo,0.47,0.06,3900000,23600000,3,3,2890000,963333.33,29,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O023,Empresa ficticia 023,FIC-E023,4,3,2,1,Servicios,0,6,Expansion,0.93,0.54,14500000,25400000,10,10,16870000,1687000,44,Simulacion independiente,2026-01-01,FIC-X03
+FIC-O024,Empresa ficticia 024,FIC-E024,2,2,1,1,Tecnologia,0,8,Revision,0.83,0.1,13900000,25700000,7,7,8030000,1147142.86,18,Simulacion independiente,2026-01-01,FIC-X01
+FIC-O025,Empresa ficticia 025,FIC-E025,2,2,2,0,Servicios,0,1,Estable,0.1,0.03,10000000,23200000,9,9,15270000,1696666.67,41,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O026,Empresa ficticia 026,FIC-E026,4,3,0,1,Servicios,0,5,Sin clasificar,0.46,0.4,10400000,15800000,6,6,9470000,1578333.33,30,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O027,Empresa ficticia 027,FIC-E027,2,3,0,1,Tecnologia,0,5,Sin clasificar,0.2,0.29,2900000,4500000,9,9,12690000,1410000,15,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O028,Empresa ficticia 028,FIC-E028,2,1,0,1,Servicios,0,3,Seguimiento,0.09,0.38,13200000,14800000,10,10,16020000,1602000,33,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O029,Empresa ficticia 029,FIC-E029,3,3,2,0,Industria,0,7,Recuperacion,0.45,0.32,6100000,8800000,6,6,12040000,2006666.67,23,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O030,Empresa ficticia 030,FIC-E030,1,1,0,0,Servicios,0,1,Estable,0.07,0.08,6300000,24100000,4,4,5380000,1345000,24,Simulacion independiente,2026-01-01,FIC-X05
+FIC-O031,Empresa ficticia 031,FIC-E031,4,3,1,0,Comercio,0,7,Recuperacion,0.15,0.57,1400000,7400000,8,8,11060000,1382500,21,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O032,Empresa ficticia 032,FIC-E032,4,3,0,1,Comercio,0,6,Expansion,0.32,0.71,0,11500000,11,11,16820000,1529090.91,24,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O033,Empresa ficticia 033,FIC-E033,1,4,0,1,Tecnologia,0,3,Seguimiento,0.66,0.03,6900000,12000000,12,12,20210000,1684166.67,33,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O034,Empresa ficticia 034,FIC-E034,3,4,1,1,Comercio,0,5,Sin clasificar,0.75,0.17,5200000,19400000,13,13,23410000,1800769.23,45,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O035,Empresa ficticia 035,FIC-E035,3,3,0,1,Tecnologia,0,8,Revision,0.99,0.71,10700000,26400000,13,13,22030000,1694615.38,34,Simulacion independiente,2026-01-01,FIC-X03
+FIC-O036,Empresa ficticia 036,FIC-E036,1,2,1,1,Servicios,0,2,Desarrollo,0.25,0.25,12900000,21500000,8,8,9570000,1196250,29,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O037,Empresa ficticia 037,FIC-E037,2,1,2,1,Industria,0,3,Seguimiento,0.49,0.53,8900000,28200000,13,13,18960000,1458461.54,44,Simulacion independiente,2026-01-01,FIC-X09
+FIC-O038,Empresa ficticia 038,FIC-E038,2,4,0,0,Servicios,0,7,Recuperacion,0.69,0.82,10900000,25300000,13,13,19660000,1512307.69,40,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O039,Empresa ficticia 039,FIC-E039,3,3,0,0,Comercio,0,6,Expansion,0.19,0.93,14400000,24100000,9,9,13860000,1540000,33,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O040,Empresa ficticia 040,FIC-E040,4,4,0,1,Comercio,0,7,Recuperacion,0.18,0.79,9200000,24100000,9,9,14090000,1565555.56,42,Simulacion independiente,2026-01-01,FIC-X03
+FIC-O041,Empresa ficticia 041,FIC-E041,1,4,1,0,Comercio,0,3,Seguimiento,0.01,0.47,7300000,26900000,11,11,14380000,1307272.73,48,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O042,Empresa ficticia 042,FIC-E042,4,2,1,0,Tecnologia,0,4,Restriccion,0.06,0.65,1500000,9400000,6,6,4860000,810000,43,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O043,Empresa ficticia 043,FIC-E043,4,1,0,0,Industria,0,3,Seguimiento,0.12,0.03,600000,3400000,13,13,18820000,1447692.31,45,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O044,Empresa ficticia 044,FIC-E044,3,2,2,1,Tecnologia,0,5,Sin clasificar,0.2,0.97,14400000,15300000,8,8,12720000,1590000,10,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O045,Empresa ficticia 045,FIC-E045,3,1,1,1,Comercio,0,7,Recuperacion,0.68,0.92,0,19400000,11,11,16200000,1472727.27,38,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O046,Empresa ficticia 046,FIC-E046,1,4,2,0,Servicios,0,7,Recuperacion,0.62,0.94,11000000,24000000,13,13,18860000,1450769.23,53,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O047,Empresa ficticia 047,FIC-E047,1,3,0,1,Tecnologia,0,4,Restriccion,0.54,0.07,4300000,24000000,11,11,15980000,1452727.27,24,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O048,Empresa ficticia 048,FIC-E048,2,2,2,0,Industria,0,3,Seguimiento,0.89,0.55,9700000,23000000,9,9,12900000,1433333.33,37,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O049,Empresa ficticia 049,FIC-E049,3,1,1,1,Industria,0,5,Sin clasificar,0.04,0.19,9700000,13700000,7,7,11820000,1688571.43,9,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O050,Empresa ficticia 050,FIC-E050,4,2,2,0,Industria,0,8,Revision,0.81,0.77,4600000,8100000,8,8,11840000,1480000,39,Simulacion independiente,2026-01-01,FIC-X05
+FIC-O051,Empresa ficticia 051,FIC-E051,3,2,0,1,Servicios,0,1,Estable,0.5,0.17,700000,11000000,7,7,12190000,1741428.57,26,Simulacion independiente,2026-01-01,FIC-X01
+FIC-O052,Empresa ficticia 052,FIC-E052,1,2,1,1,Tecnologia,0,4,Restriccion,0.56,0.77,13300000,31100000,5,5,5980000,1196000,35,Simulacion independiente,2026-01-01,FIC-X09
+FIC-O053,Empresa ficticia 053,FIC-E053,1,2,0,0,Tecnologia,0,6,Expansion,0.62,0.06,7800000,20300000,5,5,6810000,1362000,8,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O054,Empresa ficticia 054,FIC-E054,1,1,1,0,Servicios,0,2,Desarrollo,0.04,0.81,12600000,24300000,10,10,15390000,1539000,43,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O055,Empresa ficticia 055,FIC-E055,2,2,1,0,Comercio,0,2,Desarrollo,0.45,0.89,8000000,13600000,11,11,15200000,1381818.18,16,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O056,Empresa ficticia 056,FIC-E056,2,4,1,0,Industria,0,6,Expansion,0.07,0.72,5900000,22600000,6,6,6530000,1088333.33,29,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O057,Empresa ficticia 057,FIC-E057,4,3,2,1,Comercio,0,4,Restriccion,0.99,0.42,4300000,18400000,9,9,11040000,1226666.67,37,Simulacion independiente,2026-01-01,FIC-X05
+FIC-O058,Empresa ficticia 058,FIC-E058,4,4,1,0,Comercio,0,6,Expansion,0.8,0.08,3700000,16800000,8,8,11680000,1460000,16,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O059,Empresa ficticia 059,FIC-E059,1,3,2,0,Comercio,0,2,Desarrollo,0.86,0.17,14100000,33600000,8,8,12220000,1527500,13,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O060,Empresa ficticia 060,FIC-E060,3,1,2,1,Comercio,0,6,Expansion,0.47,0.35,14600000,30900000,5,5,6570000,1314000,42,Simulacion independiente,2026-01-01,FIC-X05
+FIC-O061,Empresa ficticia 061,FIC-E061,4,1,0,0,Industria,0,8,Revision,0.67,0.49,1900000,14300000,9,9,12980000,1442222.22,28,Simulacion independiente,2026-01-01,FIC-X09
+FIC-O062,Empresa ficticia 062,FIC-E062,1,2,0,0,Servicios,0,2,Desarrollo,0.2,0.85,12600000,21200000,7,7,9740000,1391428.57,38,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O063,Empresa ficticia 063,FIC-E063,1,4,1,1,Tecnologia,0,8,Revision,0.81,0.75,6500000,10100000,12,12,19120000,1593333.33,13,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O064,Empresa ficticia 064,FIC-E064,3,4,0,0,Comercio,0,4,Restriccion,0.52,0.76,5400000,8000000,8,8,10600000,1325000,18,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O065,Empresa ficticia 065,FIC-E065,1,1,0,1,Tecnologia,0,5,Sin clasificar,0.27,0.31,6300000,20500000,5,5,7690000,1538000,40,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O066,Empresa ficticia 066,FIC-E066,3,2,1,0,Servicios,0,8,Revision,0.47,0.29,12500000,19400000,6,6,7470000,1245000,9,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O067,Empresa ficticia 067,FIC-E067,2,2,0,1,Servicios,0,4,Restriccion,0.73,0.75,11000000,16200000,17,17,25490000,1499411.76,39,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O068,Empresa ficticia 068,FIC-E068,2,4,1,0,Servicios,0,8,Revision,0.22,0.96,3500000,4400000,8,8,11760000,1470000,32,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O069,Empresa ficticia 069,FIC-E069,1,4,0,0,Tecnologia,0,4,Restriccion,0.53,0.68,3900000,11600000,13,13,18520000,1424615.38,13,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O070,Empresa ficticia 070,FIC-E070,3,2,1,1,Industria,0,5,Sin clasificar,0.69,0.85,11700000,18100000,9,9,15420000,1713333.33,40,Simulacion independiente,2026-01-01,FIC-X07
+FIC-O071,Empresa ficticia 071,FIC-E071,3,4,2,0,Industria,0,2,Desarrollo,0.93,0.57,10400000,25900000,7,7,10110000,1444285.71,18,Simulacion independiente,2026-01-01,FIC-X03
+FIC-O072,Empresa ficticia 072,FIC-E072,4,3,2,0,Industria,0,3,Seguimiento,0.23,0.69,14700000,21900000,6,6,6380000,1063333.33,9,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O073,Empresa ficticia 073,FIC-E073,3,3,0,0,Industria,0,4,Restriccion,0.21,0.31,7200000,8500000,9,9,15640000,1737777.78,19,Simulacion independiente,2026-01-01,FIC-X05
+FIC-O074,Empresa ficticia 074,FIC-E074,1,3,0,1,Tecnologia,0,2,Desarrollo,0.56,0.8,7100000,23900000,6,6,11600000,1933333.33,32,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O075,Empresa ficticia 075,FIC-E075,4,3,2,0,Servicios,0,8,Revision,0.27,0.63,12200000,23300000,10,10,14510000,1451000,49,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O076,Empresa ficticia 076,FIC-E076,1,2,1,0,Tecnologia,0,1,Estable,0.58,0.07,10500000,25200000,7,7,8310000,1187142.86,35,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O077,Empresa ficticia 077,FIC-E077,1,3,2,0,Comercio,0,4,Restriccion,0.49,0.61,13400000,24300000,8,8,13740000,1717500,9,Simulacion independiente,2026-01-01,FIC-X04
+FIC-O078,Empresa ficticia 078,FIC-E078,2,2,2,1,Comercio,0,7,Recuperacion,0.01,0.14,1400000,11000000,12,12,16600000,1383333.33,37,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O079,Empresa ficticia 079,FIC-E079,4,1,2,0,Industria,0,2,Desarrollo,0.95,0.37,3800000,21500000,7,7,11360000,1622857.14,37,Simulacion independiente,2026-01-01,FIC-X12
+FIC-O080,Empresa ficticia 080,FIC-E080,1,1,1,0,Tecnologia,0,2,Desarrollo,0.61,0.43,11100000,24600000,9,9,15700000,1744444.44,49,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O081,Empresa ficticia 081,FIC-E081,4,3,2,0,Servicios,0,6,Expansion,0.19,0.21,6900000,24900000,8,8,15200000,1900000,38,Simulacion independiente,2026-01-01,FIC-X09
+FIC-O082,Empresa ficticia 082,FIC-E082,2,2,0,0,Comercio,0,6,Expansion,0.64,0.24,12900000,20200000,8,8,12540000,1567500,36,Simulacion independiente,2026-01-01,FIC-X02
+FIC-O083,Empresa ficticia 083,FIC-E083,3,4,0,1,Tecnologia,0,8,Revision,0.95,0.74,7200000,19100000,12,12,17600000,1466666.67,50,Simulacion independiente,2026-01-01,FIC-X11
+FIC-O084,Empresa ficticia 084,FIC-E084,2,2,0,0,Tecnologia,0,8,Revision,0.72,0.37,11900000,28600000,11,11,16810000,1528181.82,43,Simulacion independiente,2026-01-01,FIC-X05
+FIC-O085,Empresa ficticia 085,FIC-E085,2,2,0,1,Tecnologia,0,6,Expansion,0.21,0.9,5900000,20300000,7,7,12900000,1842857.14,45,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O086,Empresa ficticia 086,FIC-E086,4,2,0,0,Tecnologia,0,3,Seguimiento,0.68,0.37,13200000,33100000,9,9,12890000,1432222.22,42,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O087,Empresa ficticia 087,FIC-E087,2,1,2,1,Comercio,0,3,Seguimiento,0.69,0.71,2100000,17600000,11,11,14950000,1359090.91,26,Simulacion independiente,2026-01-01,FIC-X09
+FIC-O088,Empresa ficticia 088,FIC-E088,4,2,1,0,Tecnologia,0,4,Restriccion,0.86,0.09,2300000,21100000,13,13,20040000,1541538.46,25,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O089,Empresa ficticia 089,FIC-E089,2,4,2,1,Servicios,0,2,Desarrollo,0.5,0.1,14200000,27600000,12,12,18690000,1557500,50,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O090,Empresa ficticia 090,FIC-E090,1,3,2,1,Industria,0,2,Desarrollo,0.35,0.55,5000000,6200000,11,11,19870000,1806363.64,47,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O091,Empresa ficticia 091,FIC-E091,2,4,2,1,Servicios,0,5,Sin clasificar,0.27,0.57,3700000,21800000,9,9,11390000,1265555.56,18,Simulacion independiente,2026-01-01,FIC-X06
+FIC-O092,Empresa ficticia 092,FIC-E092,2,1,1,1,Tecnologia,0,2,Desarrollo,0.05,0.25,9200000,20600000,7,7,9910000,1415714.29,26,Simulacion independiente,2026-01-01,FIC-X03
+FIC-O093,Empresa ficticia 093,FIC-E093,4,1,2,1,Tecnologia,0,8,Revision,0.1,0.22,2400000,3600000,10,10,16620000,1662000,46,Simulacion independiente,2026-01-01,FIC-X08
+FIC-O094,Empresa ficticia 094,FIC-E094,3,1,2,1,Comercio,0,5,Sin clasificar,0.46,0.6,11100000,14700000,10,10,10120000,1012000,16,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O095,Empresa ficticia 095,FIC-E095,3,3,1,0,Industria,0,1,Estable,0.37,0.14,9700000,28800000,11,11,15000000,1363636.36,29,Simulacion independiente,2026-01-01,FIC-X10
+FIC-O096,Empresa ficticia 096,FIC-E096,2,3,2,0,Tecnologia,0,8,Revision,0.77,0.77,2600000,20500000,10,10,15780000,1578000,30,Simulacion independiente,2026-01-01,FIC-X07

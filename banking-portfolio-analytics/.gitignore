@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+*.sqlite
+~$*
+.DS_Store
+Thumbs.db
+.pbi/cache.abf
+.pbi/localSettings.json
+
+# Local binary report; may contain machine-specific source paths
+*.pbix

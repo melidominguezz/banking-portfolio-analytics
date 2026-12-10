@@ -1,0 +1,51 @@
+createOrReplace
+
+	ref table Cartera
+
+		measure Clientes = DISTINCTCOUNT(Cartera[CLIENTE_ID])
+			formatString: #,##0
+
+		measure Empresas = DISTINCTCOUNT(Cartera[EMPRESA_ID])
+			formatString: #,##0
+
+		measure 'Haber promedio' = AVERAGE(Cartera[HABER_UMES])
+			formatString: $ #,##0
+
+		measure 'Saldo préstamos' = SUM(Cartera[SALDO_ACTUAL])
+			formatString: $ #,##0
+
+		measure 'Calidad %' = DIVIDE(SUM(Cartera[CALIDAD_OK]), COUNTROWS(Cartera))
+			formatString: 0.00%
+
+		measure 'Clientes con oportunidad' = CALCULATE(DISTINCTCOUNT(Cartera[CLIENTE_ID]), FILTER(Cartera, Cartera[OP_TARJETA]+Cartera[OP_SEGURO]+Cartera[OP_AHORRO]>0))
+			formatString: #,##0
+
+		measure 'Oportunidades tarjeta' = SUM(Cartera[OP_TARJETA])
+			formatString: #,##0
+
+		measure 'Oportunidades seguro' = SUM(Cartera[OP_SEGURO])
+			formatString: #,##0
+
+		measure 'Oportunidades ahorro' = SUM(Cartera[OP_AHORRO])
+			formatString: #,##0
+
+		measure 'Penetración tarjeta A' = AVERAGE(Cartera[TARJETA_A])
+			formatString: 0.00%
+
+		measure 'Penetración tarjeta B' = AVERAGE(Cartera[TARJETA_B])
+			formatString: 0.00%
+
+		measure 'Penetración seguros' = AVERAGE(Cartera[TIENE_SEGUROS])
+			formatString: 0.00%
+
+		measure 'Registros con alertas' = COUNTROWS(Cartera)-SUM(Cartera[CALIDAD_OK])
+			formatString: #,##0
+
+		measure 'Haber mensual' = AVERAGE(Historial[HABER])
+			formatString: $ #,##0
+
+		measure 'Clientes con haber mensual' = CALCULATE(DISTINCTCOUNT(Historial[CLIENTE_ID]), FILTER(Historial, NOT ISBLANK(Historial[HABER])))
+			formatString: #,##0
+
+		measure 'Productos promedio mensual' = AVERAGE(Historial[PRODUCTOS])
+			formatString: 0.00
