@@ -1,0 +1,9 @@
+# Power Query source files
+*.m linguist-language=PowerQuery
+*.pq linguist-language=PowerQuery
+
+# Generated report definitions
+power-bi/report-source/** linguist-generated=true
+
+# Synthetic datasets
+datos/*.csv linguist-generated=true
